@@ -30,7 +30,7 @@ elastica の原理、管理規約、自己仕様とその判断の経緯を一�
 | 仕様とモデル形式 | [自己仕様](docs/specs/) と [メタモデル](docs/metamodel/)。[仕様一覧](docs/spec-index.md)から対象を探す |
 | 疑問や提案、採否の理由 | [メモ](docs/notes/inbox/) と [Issue](docs/issues/)。[記述規約](docs/authoring.md)に沿って更新する |
 
-検証器の実装は別の正本です。[検証手順](docs/metamodel.md#再現方法と限界)では、冒頭の [`paths.docs` が指す文書ディレクトリ](docs/specs/specification/E-061.md#ディレクトリの設定)を入力にします。
+[プロジェクト単位の検査](docs/metamodel.md#プロジェクト単位の検査)は、このファイルの [`paths`](docs/specs/specification/E-061.md#ディレクトリの設定) から文書と規約を探し、仕様・Issue・開発規約の ID 参照を照合します。
 
 ## 原理と用途別の規約
 

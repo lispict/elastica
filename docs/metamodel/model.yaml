@@ -32,6 +32,31 @@ records:
       - {name: type, type: text}
       - {name: target, type: text}
 
+  - name: paths
+    fields:
+      - {name: docs, type: text, optional: true}
+      - {name: elastica, type: text, optional: true}
+  - name: issue
+    fields:
+      - {name: id, type: text}
+      - {name: kind, type: text}
+      - {name: status, type: text}
+      - {name: priority, type: text, optional: true}
+      - {name: targets, type: text, many: true}
+      - {name: decisions, type: issue_decision, many: true, optional: true}
+  - name: issue_decision
+    fields:
+      - {name: key, type: text}
+      - {name: targets, type: text, many: true}
+      - {name: revision, type: text}
+      - {name: scope, type: text}
+      - {name: outcome, type: text}
+      - {name: reason, type: text}
+  - name: radix_reference
+    fields:
+      - {name: section, type: text}
+      - {name: specs, type: text, many: true}
+
 kinds:
   - {name: task, label: 業務タスク}
   - {name: function, label: 機能}

@@ -1,6 +1,15 @@
+---
+references:
+  - {section: specification, specs: [E-045, E-061]}
+  - {section: issue, specs: [E-046, E-047]}
+  - {section: review, specs: [E-033]}
+  - {section: impact, specs: [E-053]}
+  - {section: handoff, specs: [E-040]}
+---
+
 # 開発で使う radix
 
-変更について知りたいことから、該当する節を選ぶ。以下の見出しは参照先で、作業順は定めない。
+変更について知りたいことから、該当する節を選ぶ。以下の見出しは参照先で、作業順は定めない。冒頭の [`references`](../../docs/metamodel.md#開発規約から仕様を辿る) は各節に対応する自己仕様を指す。採否は参照先の `decision` で確認する。
 
 ## specification
 
