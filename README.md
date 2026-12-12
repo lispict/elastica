@@ -4,7 +4,11 @@
 
 elastica は、人間と AI が知識を共有し、使いながら更新していくための知識管理手法です。[elastica — germen](elastica/germen.md) に、その出発点となる考え方を記しています。
 
-初めての方は下の二枚から、作業を再開する方は [次に確かめること](PROJECT.md#次に確かめること)から読めます。
+## 一枚から始める
+
+一つの問いを選び、今の答えと根拠、まだ分からないことを書きます。続報が届いたら、次の人が同じ場所で今の答えを読めるように更新します。判断が変わった理由も辿れるようにします。
+
+例えば、読書会の案内に「対面は図書室。雨天は集会室。オンラインの参加先は続報待ち」とあります。主催者から参加先が届いたら、最後の一文を更新します。雨天の条件は残ります。[一枚の案内を引き継いだ試行](docs/issues/20261212_nemusの最小構成と知識体系の境界.md#読書会の更新試行)では、元の会話を知らない AI もこの変更ができました。
 
 ## 二枚の文書で試す
 
@@ -20,17 +24,14 @@ elastica は、人間と AI が知識を共有し、使いながら更新して�
 
 新しい対話で例外が見つかったら、どの条件で答えが変わるかを確かめ、該当する知識を更新します。
 
-## germen・radix・serta
+## 用途に合わせて広げる
 
-[germen の最小規約案](elastica/germen/README.md)では、専用ツールも radix も使わず、一つの文書を更新する例を示しています。[radix](elastica/radix/README.md) は個別に選べる管理規約です。用途ごとに規約を組み合わせて適用条件を定める体系を、ここでは [habitat](elastica/GLOSSARY.md#habitat) と呼びます。今の目的に合わせて知識を選び、編み合わせたコンテキストを [serta](elastica/GLOSSARY.md#serta) と呼びます。
-
-| habitat | 扱うこと |
+| したいこと | 読むところ |
 | --- | --- |
-| [development](elastica/habitat/development.md) | 仕様と設計意図を結び、実装範囲を確かめる |
-| [notes](elastica/habitat/notes.md) | 断片的な疑問を整理し、既存の知識に統合する |
-| [memory](elastica/habitat/memory.md) | AI が観測と推測を区別し、新しい根拠で認識を更新する |
-
-[プロジェクト方針](PROJECT.md)に沿って、最初に [ソフトウェア開発](docs/software-development.md) で実践しています。notes と memory は検討中です。[自己仕様64件の仕分け](docs/germen-boundary.md)に、原理として残す部分と用途別の制約をまとめました。
+| 既存の資料から始める | [正本を移さずに導入した例](docs/issues/20261212_nemusの最小構成と知識体系の境界.md#既存プロジェクトへの導入試行) |
+| 同じ判断を繰り返すときに規約を選ぶ | [開発・メモ整理・AI の記憶への適用と検討状況](elastica/radix/README.md) |
+| 次の人や AI に必要な部分を渡す | [同じ知識から目的に応じて抜き出す例](elastica/germen/README.md#serta) |
+| elastica 自身の開発を再開する | [このプロジェクトの正本と作業方針](PROJECT.md)・[次に確かめること](PROJECT.md#次に確かめること) |
 
 ## 道具との関係
 

@@ -1,6 +1,6 @@
 # radix と habitat
 
-radix は個別に選べる管理規約。実務に合わせて `issue`、`review` など一般的な英語で呼ぶ。一つの用途でしか使わなくてもよい。用途ごとに radix を選び、適用条件を定める体系を [habitat](../GLOSSARY.md#habitat)（仮称）と呼ぶ。
+[一枚の文書](../germen/README.md)を更新するだけなら、追加の規約は要らない。例えば「この変更を実装してよいか」を繰り返し判断するときは、[habitat](../GLOSSARY.md#habitat) から作業に合う [radix](../GLOSSARY.md#radix) を選ぶ。個々の規約には `issue`、`review` など実務に合わせた英語の名前を使う。
 
 用途別の入口は `elastica/habitat/` に置き、[開発で選ぶ規約](development.md)はこのディレクトリで管理する。ファイル名や見出しの数で規約の単位を決めない。
 
