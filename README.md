@@ -12,7 +12,7 @@ elastica は、業務とシステムの仕様を育てながら変更の影響�
 
 [ISSUE-001 業務タスクとデータの関係](issues/ISSUE-001.md) では、ワーカーの実装タスクから引き継ぎ情報を経て、レビュー記録と起点の Issue を辿る[関係型の変更案](docs/relationships.md)をレビューできます。
 
-ほかに優先度の高い課題として、[参照 ID の読みやすさ](issues/ISSUE-002.md)、[設計判断の追跡](issues/ISSUE-003.md)、[メタモデルの変更と移行](issues/ISSUE-004.md) を記録しています。
+ほかに優先度の高い課題として、[ファイル名と参照 ID の読みやすさ](issues/ISSUE-002.md)、[設計判断の追跡](issues/ISSUE-003.md)、[メタモデルの変更と移行](issues/ISSUE-004.md) を記録しています。
 
 > **Build by growing.**
 
