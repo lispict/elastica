@@ -10,6 +10,12 @@ radix は [germen](../germen.md) の原理を特定の用途で具体化し、�
 
 [概念辞書の nemus](../GLOSSARY.md#nemus) では、知識の育て方と、育てる対象を別々に捉える例を示します。
 
+## radix の中の規約を呼び分ける
+
+用途や実務上の役割には、`development`、`issue`、`review` のように一般的な英語を使う。例えば「development の [issue](development/radix.md#issue) を参照する」と言えば、課題の扱いを指せる。本文では「課題」「レビュー」のように日本語で説明できる。
+
+個別に参照できる規約を、どこまで独立した radix として選べるようにするかは[粒度の検討](../issues/20261212_radixの粒度と組み合わせ方.md#分ける目安の提案)に残している。
+
 ## serta を編むときの分担
 
 [germen](../germen/README.md#serta) に従い、目的に必要な情報を選び、正本へ戻る手掛かりを残す。radix は用途ごとに、何を含めるか、何を除くか、何が足りなければ判断を留保するかを決める。その結果を [serta](../GLOSSARY.md#serta) と呼ぶ。
