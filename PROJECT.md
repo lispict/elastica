@@ -35,7 +35,7 @@ development:
 
 ## 次に確かめること
 
-[germen・radix・nemus の関係と elastica の適用方法](issues/20261212_elasticaの適用方法.md)のうち、[更新時に継承関係を解決する方針](radix/README.md#規約の継承を解決する時点)に沿って、初見の AI が手元の文書だけで有効な規約を特定できるかを[確認します](issues/20261212_elasticaの適用方法.md#確認条件)。
+[germen・radix・nemus の関係と elastica の適用方法](issues/20261212_elasticaの適用方法.md)のうち、[nemus の最小構成と知識体系の境界](issues/20261212_nemusの最小構成と知識体系の境界.md)を検討します。[更新時に継承関係を解決する方針](radix/README.md#規約の継承を解決する時点)に沿って、初見の AI が手元の文書だけで有効な規約を特定できるかを[確認します](issues/20261212_elasticaの適用方法.md#確認条件)。
 
 [germen の試行結果](issues/20261212_germenの最小構成とradixの責務境界.md#最小規約に反映した判断)を踏まえ、次の引き継ぎでは、要約を読んだ人が「まだ決まっていないこと」と「あえて決めないこと」を区別できるか確かめます。
 
