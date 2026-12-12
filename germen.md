@@ -1,4 +1,4 @@
-# elastica — Seed
+# elastica — germen
 
 ## 本質
 

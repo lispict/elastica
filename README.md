@@ -2,13 +2,13 @@
 
 **知識を増やすのではなく、知識体系を育てる。**
 
-elastica は、人間と AI が知識を共有し、使いながら更新していくための知識管理手法です。[elastica — Seed](SEED.md) に、その出発点となる考え方を記しています。
+elastica は、人間と AI が知識を共有し、使いながら更新していくための知識管理手法です。[elastica — germen](germen.md) に、その出発点となる考え方を記しています。
 
-[概念辞書](GLOSSARY.md)では、Seed と Root の違いや、知識の単位とつながりにどんな名前が合うかを、二枚の文書で説明しています。
+[概念辞書](GLOSSARY.md)では、germen と radix の違いや、知識の単位 folium とそのつながり pons の意味を、二枚の文書で説明しています。
 
 ## 二枚の文書で試す
 
-[なぜ elastica と呼ぶのか](seed/examples/名前の由来.md) から読み始めてください。モチーフになった橋について疑問が湧いたら、本文のリンクを辿れます。[二枚に分けた理由](seed/README.md)も残しています。
+[なぜ elastica と呼ぶのか](germen/examples/名前の由来.md) から読み始めてください。モチーフになった橋について疑問が湧いたら、本文のリンクを辿れます。[二枚に分けた理由](germen/README.md)も残しています。
 
 ## 次の対話に何が残るか
 
@@ -18,17 +18,17 @@ elastica は、人間と AI が知識を共有し、使いながら更新して�
 
 新しい対話で例外が見つかったら、どの条件で答えが変わるかを確かめ、該当する知識を更新します。
 
-## Seed・Root・Sap
+## germen・radix・sucus
 
-[Seed の最小規約案](seed/README.md)では、専用ツールも Root も使わず、一つの文書を更新する例を示しています。[Root](roots/README.md) は用途ごとに知識の育て方と使い方を定めます。その知識から今の目的に合わせて取り出したコンテキストを [Sap](GLOSSARY.md#sap) と呼びます。
+[germen の最小規約案](germen/README.md)では、専用ツールも radix も使わず、一つの文書を更新する例を示しています。[radix](radix/README.md) は用途ごとに知識の育て方と使い方を定めます。その知識から今の目的に合わせて取り出したコンテキストを [sucus](GLOSSARY.md#sucus) と呼びます。
 
-| Root | 扱うこと |
+| radix | 扱うこと |
 | --- | --- |
-| [Development](roots/development/ROOT.md) | 仕様と設計意図を結び、実装範囲を確かめる |
-| [Notes](roots/notes/ROOT.md) | 断片的な疑問を整理し、既存の知識に統合する |
-| [Memory](roots/memory/ROOT.md) | AI が観測と推測を区別し、新しい根拠で認識を更新する |
+| [development](radix/development/radix.md) | 仕様と設計意図を結び、実装範囲を確かめる |
+| [notes](radix/notes/radix.md) | 断片的な疑問を整理し、既存の知識に統合する |
+| [memory](radix/memory/radix.md) | AI が観測と推測を区別し、新しい根拠で認識を更新する |
 
-[プロジェクト方針](PROJECT.md)に沿って、最初に [ソフトウェア開発](docs/software-development.md) で実践しています。Notes と Memory は検討中です。[自己仕様64件の仕分け](docs/seed-boundary.md)に、原理として残す部分と用途別の制約をまとめました。
+[プロジェクト方針](PROJECT.md)に沿って、最初に [ソフトウェア開発](docs/software-development.md) で実践しています。notes と memory は検討中です。[自己仕様64件の仕分け](docs/germen-boundary.md)に、原理として残す部分と用途別の制約をまとめました。
 
 ## 道具との関係
 
