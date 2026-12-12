@@ -1,17 +1,17 @@
 # メタモデルの自己記述と最初の読み込み
 
-[実験の Issue](../issues/20261212_メタモデルの自己記述とブートストラップ.md) で、`specs/` を読むための定義と読取器の役割分担を初期設計として採用した。Ruby はこの境界を確認する実験に使用した。
+[実験の Issue](issues/20261212_メタモデルの自己記述とブートストラップ.md) で、`docs/specs/` を読むための定義と読取器の役割分担を初期設計として採用した。Ruby はこの境界を確認する実験に使用した。
 
 ## 一つの関係を読む
 
-[E-041](../specs/agent/E-041.md) は `task` で、入力として [E-040](../specs/agent/E-040.md) を指定している。[model.yaml](../metamodel/model.yaml) の `element` は `relationships` を省略可能な `edge` のリストと定義する。各 `edge` に必要な値は `type` と `target`。読取器は `reads` の定義を引き、始点の `task` と終点の `data` をそれぞれ許容集合と照合する。要素 ID は YAML から読み、名前と本文は Markdown から取得する。
+[E-041](specs/agent/E-041.md) は `task` で、入力として [E-040](specs/agent/E-040.md) を指定している。[model.yaml](metamodel/model.yaml) の `element` は `relationships` を省略可能な `edge` のリストと定義する。各 `edge` に必要な値は `type` と `target`。読取器は `reads` の定義を引き、始点の `task` と終点の `data` をそれぞれ許容集合と照合する。要素 ID は YAML から読み、名前と本文は Markdown から取得する。
 
 | データ | 何を定義するか | 根拠 |
 | --- | --- | --- |
-| `records.element`、`records.edge`（名前で検索） | 項目と型、必須・省略可、単一・複数 | [E-002](../specs/specification/E-002.md)、[E-005](../specs/specification/E-005.md)、[E-045](../specs/specification/E-045.md) |
+| `records.element`、`records.edge`（名前で検索） | 項目と型、必須・省略可、単一・複数 | [E-002](specs/specification/E-002.md)、[E-005](specs/specification/E-005.md)、[E-045](specs/specification/E-045.md) |
 | `kinds`、`decisions` | 種別、判断状態の語彙 | [記述規約](authoring.md#初期の記述規約) |
-| `relations` | ラベル、許可する始点と終点。両集合の全組合せを許す | [E-013](../specs/verification/E-013.md)、[関係型](relationships.md) |
-| [domains.yaml](../metamodel/domains.yaml) | このプロジェクトで選べる主所属。共通の種別定義から分離 | [E-004](../specs/specification/E-004.md) |
+| `relations` | ラベル、許可する始点と終点。両集合の全組合せを許す | [E-013](specs/verification/E-013.md)、[関係型](relationships.md) |
+| [domains.yaml](metamodel/domains.yaml) | このプロジェクトで選べる主所属。共通の種別定義から分離 | [E-004](specs/specification/E-004.md) |
 
 `record` や `reads` は定義内の語彙で、仕様 ID とは用途が異なる。今回の試作では各語彙への独立 ID の発行や、語彙の改名を自動追跡する仕組みは試していない。
 
@@ -25,14 +25,14 @@
 
 ## 再現方法と限界
 
-読取実験は別リポジトリ `検証用CLI` に移した。両リポジトリを隣に置いた場合、`検証用CLI` 側で `ruby experiments/metamodel.rb ../elastica` を実行する。専用ツールを使わずに規約を読む場合、この手順は不要。
+読取実験は別リポジトリ `検証用CLI` に移した。両リポジトリを隣に置いた場合、`検証用CLI` 側で `ruby experiments/metamodel.rb ../elastica/docs` を実行する。専用ツールを使わずに規約を読む場合、この手順は不要。
 
 移設時の比較に使った入力は `elastica` の `ae93353524c1fcbd55507fc7d2cd855653b6f5d0`、移設先の読取器は `検証用CLI` の `［非公開の検証版001］`。再現には、入力と読取器のリポジトリ名とコミット ID を対で残す。
 
-Ruby 2.6.10 の標準ライブラリで確認した。作業ツリーの仕様を読み、定義を変更した場合の比較はメモリで行う。集計は入力に応じて変わる。[初回の結果](../issues/20261212_メタモデルの自己記述とブートストラップ.md)は基準コミットの記録として残す。
+Ruby 2.6.10 の標準ライブラリで確認した。作業ツリーの仕様を読み、定義を変更した場合の比較はメモリで行う。集計は入力に応じて変わる。[初回の結果](issues/20261212_メタモデルの自己記述とブートストラップ.md)は基準コミットの記録として残す。
 
 試験対象は項目、種別、主所属、判断状態、ID の重複、参照の存在と接続条件。外部テストの `verifies` は仕様内の関係として受け付けない。自由記述の意味、廃止台帳や他種別との ID 照合、影響の伝播、診断の位置、複数版の移行は対象外。製品の CLI や完全な自己検証器は未実装。
 
 ## 版管理への引き継ぎ
 
-同じ仕様と YAML でも、読取器のフラグ解釈が変われば結果が変わり得る。再現には仕様、定義、プロジェクト語彙、読取器を特定する。すべて同じリポジトリの同じコミットにあれば、そのコミットからまとめて取得できる。未コミットの入力は別途区別する。古いコミットに定義が存在しない場合の互換規則や、外部プロジェクトが別の版を指定する方式は [ISSUE-004](../issues/ISSUE-004.md) で判断する。
+同じ仕様と YAML でも、読取器のフラグ解釈が変われば結果が変わり得る。再現には仕様、定義、プロジェクト語彙、読取器を特定する。すべて同じリポジトリの同じコミットにあれば、そのコミットからまとめて取得できる。未コミットの入力は別途区別する。古いコミットに定義が存在しない場合の互換規則や、外部プロジェクトが別の版を指定する方式は [ISSUE-004](issues/ISSUE-004.md) で判断する。

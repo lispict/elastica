@@ -1,16 +1,16 @@
 # ソフトウェア開発への適用
 
-[elastica — germen](../germen.md) を仕様管理に適用する最初の実践です。現在の規約と、将来試したい開発体験やツールの設計案をまとめています。ここでの開発工程は一例です。管理規約と仕様は elastica、検証ツールの実装は別リポジトリの 検証用CLI で管理します。
+[elastica — germen](../elastica/germen.md) を仕様管理に適用する最初の実践です。現在の規約と、将来試したい開発体験やツールの設計案をまとめています。ここでの開発工程は一例です。管理規約と仕様は elastica、検証ツールの実装は別リポジトリの 検証用CLI で管理します。
 
 [自己仕様の一覧とレビューの進め方](spec-index.md)から、メモ、設計相談、仕様変更、実装、検証までの仕様候補を辿れます。
 
-[development habitat](../radix/development/radix.md) に用途別の規約をまとめています。仕様を書くときは[記述規約](authoring.md)、検査できる範囲を調べるときは[メタモデル](metamodel.md)、作業を引き継ぐときは [PROJECT.md](../PROJECT.md#次に確かめること) を参照してください。
+[development habitat](../elastica/habitat/development.md) に用途別の規約をまとめています。仕様を書くときは[記述規約](authoring.md)、検査できる範囲を調べるときは[メタモデル](metamodel.md)、作業を引き継ぐときは [PROJECT.md](../PROJECT.md#次に確かめること) を参照してください。
 
 ## 名前の由来
 
 > **Build by growing.**
 
-[名前の由来](../germen/examples/名前の由来.md)にある橋のように、小さな仕様から始め、実際の変更に必要な関係や制約を加えながら、システムとともに育てます。
+[名前の由来](../elastica/germen/examples/名前の由来.md)にある橋のように、小さな仕様から始め、実際の変更に必要な関係や制約を加えながら、システムとともに育てます。
 
 ## 解きたい問題
 
@@ -28,7 +28,7 @@ elastica では、業務上の目的やルールから、システム機能、�
 
 ## 最初の業務シナリオ
 
-例えば [参照整合性検証](../specs/verification/E-014.md) を開くと、その版での振る舞いと、進行中の変更案を区別して読めるようにします。変更履歴からは、過去の Issue、採用理由、仕様の差分、対応する Merge Request と検証結果を辿れます。Radial でも同じ仕様 ID を起点に、複数の仕様にまたがる Issue を選択して議論に戻れるようにします。
+例えば [参照整合性検証](specs/verification/E-014.md) を開くと、その版での振る舞いと、進行中の変更案を区別して読めるようにします。変更履歴からは、過去の Issue、採用理由、仕様の差分、対応する Merge Request と検証結果を辿れます。Radial でも同じ仕様 ID を起点に、複数の仕様にまたがる Issue を選択して議論に戻れるようにします。
 
 当面はプロジェクト内の Markdown を Issue の正本とし、GitLab・GitHub の Issue 連携は検討範囲から外します。開発者が [Issue に変更の目的と対象](authoring.md) を書き、エージェントと設計を議論します。開発者は、実装に着手する前に仕様の差分を確認し、実装の完了時にその仕様と実装を照らし合わせます。
 
@@ -57,13 +57,13 @@ elastica では、業務上の目的やルールから、システム機能、�
 
 ## メモから仕様を育てる
 
-思いついたことは [notes/inbox](../notes/inbox/) に Markdown で書きます。タイトルと本文だけで始められます。関連する仕様が分かったら、[診断表示のメモ](../notes/inbox/diagnostic-display.md) のように YAML フロントマターの `related` に ID を加えます。疑問や採用しなかった案も、そのまま残せます。
+思いついたことは [docs/notes/inbox](notes/inbox/) に Markdown で書きます。タイトルと本文だけで始められます。関連する仕様が分かったら、[診断表示のメモ](notes/inbox/diagnostic-display.md) のように YAML フロントマターの `related` に ID を加えます。疑問や採用しなかった案も、そのまま残せます。
 
-独立してレビューしたい内容が固まったら、[仕様の記述方法](authoring.md) に沿って `specs/` に移します。本文は Markdown、ID・種別・所属・関係は YAML フロントマターに記述し、1要素1ファイルを基本とします。最初の例は [参照整合性検証](../specs/verification/E-014.md) です。
+独立してレビューしたい内容が固まったら、[仕様の記述方法](authoring.md) に沿って `docs/specs/` に移します。本文は Markdown、ID・種別・所属・関係は YAML フロントマターに記述し、1要素1ファイルを基本とします。最初の例は [参照整合性検証](specs/verification/E-014.md) です。
 
 ## 仕様モデル
 
-[Identity（同一性と識別）](identity.md) をメタモデルの共通原則とし、プロジェクト内で一つの論理 ID 空間を使います。採番時刻は UTC・秒単位に統一します。新規 ID は `YYYYMMDD-HHmmss-XXXXXXXXXX` の26文字とし、末尾に Base32 の乱数10文字を使います。[採用理由と判断記録](../issues/ISSUE-005.md)
+[Identity（同一性と識別）](identity.md) をメタモデルの共通原則とし、プロジェクト内で一つの論理 ID 空間を使います。採番時刻は UTC・秒単位に統一します。新規 ID は `YYYYMMDD-HHmmss-XXXXXXXXXX` の26文字とし、末尾に Base32 の乱数10文字を使います。[採用理由と判断記録](issues/ISSUE-005.md)
 
 [elastica 自身の仕様棚卸し](spec-inventory.md) に、5ドメインの仕様と、参照切れの診断を題材にした確認手順をまとめています。
 
