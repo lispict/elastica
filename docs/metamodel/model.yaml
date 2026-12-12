@@ -52,10 +52,30 @@ records:
       - {name: scope, type: text}
       - {name: outcome, type: text}
       - {name: reason, type: text}
+  - name: habitat
+    fields:
+      - {name: id, type: text}
+      - {name: uses, type: text, many: true}
   - name: radix_reference
     fields:
+      - {name: id, type: text}
       - {name: section, type: text}
       - {name: specs, type: text, many: true}
+  - name: rule_source
+    fields:
+      - {name: repository, type: text}
+      - {name: revision, type: text}
+      - {name: rules, type: inherited_rule, many: true}
+  - name: inherited_rule
+    fields:
+      - {name: target, type: text}
+      - {name: path, type: text}
+      - {name: section, type: text, optional: true}
+      - {name: changes, type: local_change, many: true}
+  - name: local_change
+    fields:
+      - {name: summary, type: text}
+      - {name: reason, type: text}
 
 kinds:
   - {name: task, label: 業務タスク}

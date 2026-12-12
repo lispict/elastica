@@ -1,3 +1,13 @@
+---
+id: 20261212-194006-P01Q7QGX2W
+uses:
+  - 20261212-194006-2KECWC0YZ0  # specification
+  - 20261212-194006-XB652GKPPW  # issue
+  - 20261212-194006-Y531AFYNR1  # review
+  - 20261212-194006-WJDKWHMWB3  # impact
+  - 20261212-194006-62MK13VJYF  # handoff
+---
+
 # development habitat
 
 仕様、設計意図、制約を管理し、変更時に何を実装し何を確かめるかを特定する。[germen](../germen/README.md) を土台に、作業に応じて以下の規約を選ぶ。メモを経由せずに仕様を記述できる。

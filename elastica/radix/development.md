@@ -1,10 +1,10 @@
 ---
 references:
-  - {section: specification, specs: [E-045, E-061]}
-  - {section: issue, specs: [E-046, E-047]}
-  - {section: review, specs: [E-033]}
-  - {section: impact, specs: [E-053]}
-  - {section: handoff, specs: [E-040]}
+  - {id: 20261212-194006-2KECWC0YZ0, section: specification, specs: [E-045, E-061]}
+  - {id: 20261212-194006-XB652GKPPW, section: issue, specs: [E-046, E-047]}
+  - {id: 20261212-194006-Y531AFYNR1, section: review, specs: [E-033]}
+  - {id: 20261212-194006-WJDKWHMWB3, section: impact, specs: [E-053]}
+  - {id: 20261212-194006-62MK13VJYF, section: handoff, specs: [E-040]}
 ---
 
 # 開発で使う radix

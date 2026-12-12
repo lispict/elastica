@@ -6,6 +6,7 @@ language: ja
 paths:
   docs: docs
   elastica: elastica
+inheritance: []
 development:
   version_control: git
   commit_policy: reviewable_units

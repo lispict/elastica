@@ -20,6 +20,36 @@ paths:
 
 このガイドの `docs/` と `elastica/` は標準配置での例です。上の設定なら、Issue は `handbook/issues/`、開発規約の入口は `config/elastica/habitat/development.md` です。設定を変えてもファイルは移動しません。移設時は設定と実際の配置、本文の相対リンクを同じ変更で揃えます。
 
+### 規約の継承元と手元の変更
+
+Git から取り込んだ規約は `PROJECT.md` の YAML 直下の `inheritance` に、同じリポジトリ・採用版ごとにまとめます。elastica 自身はここで規約を作っているので `[]` です。省略した場合も継承の記録はありません。
+
+[更新試行の A](issues/20261212_elasticaの適用方法.md#二つのプロジェクトでの更新試行) に当てはめた例です。元の試行には規約 ID がなかったため、この例のために A の development と issue にそれぞれ ID を付けました。`source` は試行で使ったローカルリポジトリの名前です。
+
+```yaml
+inheritance:
+  - repository: source
+    revision: ［非公開の検証版013］
+    rules:
+      - target: 20261212-194138-DNS6HZGF8X
+        path: elastica/habitat/development.md
+        changes:
+          - summary: 一覧を実際の保存先から作る
+            reason: 共有元の固定パスでは手元の Issue が一覧から漏れる
+      - target: 20261212-194138-KZTWG2D7D0
+        path: elastica/radix/issue.md
+        changes:
+          - summary: 保存先を tasks/ にする
+            reason: 既存の集計先を維持する
+          - summary: 再開日を記録する一行を維持する
+            reason: 比較後に加えた手元の編集を失わないため
+```
+
+- `revision` は最後に取り込んだ完全なコミット ID です。取得しただけの版、保留した版は記入しません。
+- `target` は手元の habitat または radix の ID、`path` は採用した版の共有元ルートからの相対パスです。一つのファイルに複数の規約があれば、元の見出しを `section` に記録できます。手元の ID は一つの継承元にだけ対応させます。
+- `changes` は今も残す違いとその理由です。変更がなければ `[]` にします。例の再開日は、更新時に追記を維持した理由だけを示しています。当初なぜ日付を記録することにしたかは未確認です。
+- 日常の作業では手元の本文を読みます。更新時は旧版・新版・手元を比較し、採用した本文と出典・版・残る違いを一緒に更新します。取り込んで差が消えた項目は `changes` から外し、当時の判断は Issue や Git で辿ります。
+
 ### コミットの初期設定案
 
 Git を使う新規プロジェクトでは `PROJECT.md` に `development.commit_policy: reviewable_units` を初期設定します。例えば、関係型の変更とその使用例・確認条件はまとめ、独立した採番規則の変更は別にコミットします。既存プロジェクトの設定は維持し、未設定なら初期値を自動適用しません。`main` だけを使う方針は elastica 固有です。
