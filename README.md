@@ -16,7 +16,7 @@ elastica は、業務とシステムの仕様を育てながら変更の影響�
 
 [ISSUE-003](issues/ISSUE-003.md) で、提案ごとの採否と理由を起点の Issue に記録する[手順](docs/authoring.md#提案ごとの判断を残す)を採用しました。
 
-次の課題は [メタモデルの変更と移行](issues/ISSUE-004.md) です。
+[ISSUE-004](issues/ISSUE-004.md) では、版指定前の仕様を読み続けるための[形式の版と移行手順](docs/format-version.md)を検討しています。
 
 > **Build by growing.**
 

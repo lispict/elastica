@@ -2,7 +2,7 @@
 
 ## プロジェクトの情報と生成文書
 
-ルートの [PROJECT.md](../PROJECT.md) をプロジェクト情報の正本とします。YAML に ID、種類、名前、基本言語、本文に目的と開発方針を書きます。採番の基準は [UTC・秒単位](identity.md) で共通です。形式の版をどこに記録するかは [ISSUE-004](../issues/ISSUE-004.md) で検討します。
+ルートの [PROJECT.md](../PROJECT.md) をプロジェクト情報の正本とします。YAML に ID、種類、名前、基本言語、本文に目的と開発方針を書きます。採番の基準は [UTC・秒単位](identity.md) で共通です。[形式の版と移行手順](format-version.md)では、プロジェクト単位で `format_version` を指定する案を検討しています。
 
 [文書生成の仕様](../specs/specification/E-008.md) では、README.md に利用者向けの概要と案内を、AGENTS.md にエージェント向けの作業規約を出力します。現在は設計段階のため、README.md と [AGENTS.md](../AGENTS.md) は手作業で更新します。
 
