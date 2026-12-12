@@ -18,9 +18,9 @@ elastica は、人間と AI が知識を共有し、使いながら更新して�
 
 新しい対話で例外が見つかったら、どの条件で答えが変わるかを確かめ、該当する知識を更新します。
 
-## germen・radix・sucus
+## germen・radix・serta
 
-[germen の最小規約案](germen/README.md)では、専用ツールも radix も使わず、一つの文書を更新する例を示しています。[radix](radix/README.md) は用途ごとに知識の育て方と使い方を定めます。その知識から今の目的に合わせて取り出したコンテキストを [sucus](GLOSSARY.md#sucus) と呼びます。
+[germen の最小規約案](germen/README.md)では、専用ツールも radix も使わず、一つの文書を更新する例を示しています。[radix](radix/README.md) は用途ごとに知識の育て方と使い方を定めます。今の目的に合わせて知識を選び、編み合わせたコンテキストを [serta](GLOSSARY.md#serta) と呼びます。
 
 | radix | 扱うこと |
 | --- | --- |

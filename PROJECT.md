@@ -19,7 +19,7 @@ development:
 
 ## 最優先の設計課題
 
-[germen と radix の責務境界](issues/20261212_germenの最小構成とradixの責務境界.md)を検討しています。germen は単独で実践でき、radix は用途ごとに知識の育て方と使い方を定めます。目的に応じて取り出した [sucus](GLOSSARY.md#sucus) から正本を辿れるようにします。ここでの開発規約は他の用途に自動適用しません。
+[germen と radix の責務境界](issues/20261212_germenの最小構成とradixの責務境界.md)を検討しています。germen は単独で実践でき、radix は用途ごとに知識の育て方と使い方を定めます。目的に応じて編んだ [serta](GLOSSARY.md#serta) から正本を辿れるようにします。ここでの開発規約は他の用途に自動適用しません。
 
 ## 最初の実践と開発方針
 

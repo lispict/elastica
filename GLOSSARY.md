@@ -11,7 +11,7 @@ elastica の基本概念には小文字のラテン語を使います。見出�
 | [nemus](#nemus) | Grove | 木立 | 一緒に育てている知識体系 |
 | [folium](#folium) | Leaf | 葉 | 独立して更新できる知識の単位 |
 | [pons](#pons) | Bridge | 橋 | 知識同士を結ぶ意味のある関係 |
-| [sucus](#sucus) | Sap | 樹液 | 目的に応じて取り出したコンテキスト |
+| [serta](#serta) | Sap | 葉や花を編んだ飾り | 目的に応じて知識を編み合わせたコンテキスト |
 | [cultus](#cultus) | Growth | 育成・手入れ | 知識体系を育てる営み |
 
 名称はこの表に統一します。nemus の境界、folium の粒度、pons の適用範囲、cultus の操作は実践を通じて見直します。表記は [elastica の名前の由来](germen/examples/名前の由来.md) に合わせています。
@@ -34,17 +34,19 @@ elastica の基本概念には小文字のラテン語を使います。見出�
 
 ## radix
 
-germen の原理を特定の用途で具体化し、知識の育て方と使い方を定める体系。概念、構造、関係、制約、更新方法、sucus の抽出規約、表現方法を必要に応じて組み合わせます。例えば [development radix](radix/development/radix.md) は、仕様のどの版をどこまで実装してよいかを記録する方法を扱います。
+germen の原理を特定の用途で具体化し、知識の育て方と使い方を定める体系。概念、構造、関係、制約、更新方法、serta の抽出規約、表現方法を必要に応じて組み合わせます。例えば [development radix](radix/development/radix.md) は、仕様のどの版をどこまで実装してよいかを記録する方法を扱います。
 
 同じ知識体系で複数の radix を使えます。radix を一つも選ばずに始めることもできます。階層の最上位を表すときは「ルートディレクトリ」など、対象を明記します。[各 radix の役割](radix/README.md)
 
-## sucus
+## serta
 
-人間や AI がある目的のために、知識体系とその差分から取り出したコンテキスト。目的、出典とその版、必要な内容が分かり、元の知識に戻って取り出し直せるようにします。更新は正本に反映し、必要になったら sucus を作り直します。
+人間や AI が特定の目的のために、nemus から必要な知識とその関係を選び、編み合わせたコンテキスト。目的、出典とその版、必要な内容が分かり、元の知識に戻って取り出し直せるようにします。更新は正本に反映し、必要になったら serta を作り直します。
 
-例えば「名前の由来を紹介したい」ときには命名の意図を、「根は必ず癒合するか」と聞かれたときには観察例と例外を渡します。同じ二枚から、目的の違う sucus が得られます。
+例えば「名前の由来を紹介したい」ときには命名の意図を、「根は必ず癒合するか」と聞かれたときには観察例と例外を渡します。同じ二枚から、目的の違う serta が得られます。
 
-[germen](germen/README.md#sucus) は目的に合わせて取り出す原理を扱います。用途固有の選び方は [radix](radix/README.md) に置きます。手で選んだ抜粋も、[開発用の引き継ぎ資料](radix/development/radix.md#sucus)も、同じ条件を満たせば sucus です。
+[germen](germen/README.md#serta) は目的に合わせて取り出す原理を扱います。用途固有の選び方は [radix](radix/README.md) に置きます。手で選んだ抜粋も、[開発用の引き継ぎ資料](radix/development/radix.md#serta)も、同じ条件を満たせば serta です。
+
+旧称は sucus（樹液）。必要な folium を選んで組み合わせる行為を、[葉や花を編む姿](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA%2A/Serta.html)に重ねて、serta と名付けました。
 
 ## nemus
 
