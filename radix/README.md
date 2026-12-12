@@ -5,7 +5,7 @@ radix は [germen](../germen.md) の原理を特定の用途で具体化し、�
 | radix | 固有の問い | 現在地 |
 | --- | --- | --- |
 | [development](development/radix.md) | 何を実装してよいか。変更時に何を再確認するか | 自己仕様で実践中 |
-| [notes](notes/radix.md) | 書きかけの疑問のどの部分を既存の知識へ統合できるか | 既存メモで試す案 |
+| [notes](notes/radix.md) | 書きかけの疑問のどの部分を既存の知識へ統合できるか | 診断表示のメモで試行 |
 | [memory](memory/radix.md) | 過去の観測から今回も利用できる知識はどれか | 適用仮説 |
 
 [概念辞書の nemus](../GLOSSARY.md#nemus) では、知識の育て方と、育てる対象を別々に捉える例を示します。
