@@ -14,7 +14,9 @@ elastica は、業務とシステムの仕様を育てながら変更の影響�
 
 [ISSUE-002](issues/ISSUE-002.md) で、YAML には参照先の ID を保存し、レビュー時に名前を添える[差分の表示規約](docs/authoring.md#関係の差分をレビューする)を採用しました。
 
-ほかに優先度の高い課題として、[設計判断の追跡](issues/ISSUE-003.md)、[メタモデルの変更と移行](issues/ISSUE-004.md) を記録しています。
+[ISSUE-003](issues/ISSUE-003.md) で、提案ごとの採否と理由を起点の Issue に記録する[手順](docs/authoring.md#提案ごとの判断を残す)を採用しました。
+
+次の課題は [メタモデルの変更と移行](issues/ISSUE-004.md) です。
 
 > **Build by growing.**
 

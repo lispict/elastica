@@ -1,9 +1,22 @@
 ---
 id: ISSUE-003
 kind: change_request
-status: discussing
+status: closed
 priority: high
 targets: [E-004, E-032, E-033, E-038, E-046, E-047, E-049, E-050]
+decisions:
+  - key: issue-decisions
+    targets: [E-033, E-046, E-047, E-049, E-050]
+    revision: 0e7b5af048b4bdafd20a59e80af9f639fe894fe1
+    scope: 提案ごとの対象版、範囲、採否、理由を起点の Issue に記録し、Issue ID と判断キーで参照する
+    outcome: accepted
+    reason: 複数の仕様に共通する判断を一度だけ記録し、仕様ごとに背景と結論を辿れる。
+  - key: independent-records
+    targets: [E-033, E-046]
+    revision: 0e7b5af048b4bdafd20a59e80af9f639fe894fe1
+    scope: 設計判断を独立した Markdown ファイルで管理する
+    outcome: deferred
+    reason: 起点の Issue と別に方針を改訂する必要が生じた段階で、独立 ID と参照の管理を再検討する。
 ---
 
 # 仕様から採用理由と見送った案を辿れるようにする
@@ -19,7 +32,7 @@ targets: [E-004, E-032, E-033, E-038, E-046, E-047, E-049, E-050]
 | 起点の Issue 内 | 背景と比較、結論を一緒にレビューできる。複数の仕様を一つの判断にまとめられる | Issue 内の判断キーと対象版 |
 | 独立した Markdown | 複数の Issue にまたがり、単独で更新する方針を管理しやすい | 独立 ID、各 Issue からの参照、判断記録自体の履歴 |
 
-初期案は [Issue 内の判断記録](../docs/authoring.md#提案ごとの判断を残す案) とする。判断の範囲と理由の正本を一か所に置き、レビュー記録からは Issue ID と判断キーで辿る。起点の Issue とは別に方針を改訂する必要が生じたら独立化を再検討する。
+[提案ごとの判断記録](../docs/authoring.md#提案ごとの判断を残す)を採用した。以下の E-004 は経緯を調べる例であり、今回の承認範囲には含めない。
 
 ## 主所属の根拠を辿る
 
