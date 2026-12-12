@@ -47,6 +47,8 @@ development:
 
 ## 判断の経緯
 
+[elastica が知識の育て方を扱うようになった経緯](docs/concept-history.md)に、差分からの引き継ぎ、知識の整理、規約を組み合わせる Habitat 案の背景を残しています。
+
 - [ID の発行](issues/ISSUE-005.md)と[参照先の表示](issues/ISSUE-002.md)
 - [提案ごとの採否と理由の記録](issues/ISSUE-003.md)
 - [メタモデルの宣言と検査処理の境界](issues/20261212_メタモデルの自己記述とブートストラップ.md)
