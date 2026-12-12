@@ -6,7 +6,7 @@ elastica は、業務とシステムの仕様を育てながら変更の影響�
 
 ## 自己適用で見つかった改善課題
 
-最優先の[メタモデルの自己記述とブートストラップ](issues/20261212_メタモデルの自己記述とブートストラップ.md)では、[定義と検査の境界](docs/metamodel.md)を検討しています。`ruby experiments/metamodel.rb` で、YAML の定義と自己仕様を検査し、関係型を変更した場合の影響を確認できます。
+[メタモデルの自己記述とブートストラップ](issues/20261212_メタモデルの自己記述とブートストラップ.md)では、[定義と検査の境界](docs/metamodel.md)を初期設計として採用しました。`ruby experiments/metamodel.rb` で、YAML の定義と自己仕様を検査し、関係型を変更した場合の影響を確認できます。
 
 [仕様のライフサイクル・バージョン・アーカイブ管理](issues/20261212-102218-HMHVFNRQDY.md)を検討しています。[設計案](docs/lifecycle.md)では、将来案、開発中の変更、稼働版、履歴を区別します。
 
@@ -18,7 +18,7 @@ elastica は、業務とシステムの仕様を育てながら変更の影響�
 
 [ISSUE-003](issues/ISSUE-003.md) で、提案ごとの採否と理由を起点の Issue に記録する[手順](docs/authoring.md#提案ごとの判断を残す)を採用しました。
 
-[ISSUE-004](issues/ISSUE-004.md) の[版管理方式](docs/format-version.md)は、メタモデルの範囲を決めた後に検討を再開します。
+[ISSUE-004](issues/ISSUE-004.md) の[版管理方式](docs/format-version.md)について、Git コミット方式と整数による形式指定を比較します。
 
 > **Build by growing.**
 
