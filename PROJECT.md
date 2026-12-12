@@ -19,7 +19,7 @@ development:
 
 ## 原理と用途別の規約
 
-[germen の最小規約案](germen/README.md)は一枚のテキストから試せます。[radix](radix/README.md) は用途ごとに知識の育て方と使い方を定めます。目的に応じて編んだ [serta](GLOSSARY.md#serta) から正本とその版を辿れるようにします。以下の開発規約は他の用途に自動適用しません。
+[germen の最小規約案](germen/README.md)は一枚のテキストから試せます。[radix](radix/README.md) は個別に選べる管理規約です。用途ごとに規約を組み合わせて適用条件を定める体系を、ここでは [habitat](GLOSSARY.md#habitat) と呼びます。目的に応じて編んだ [serta](GLOSSARY.md#serta) から正本とその版を辿れるようにします。以下の開発規約は他の用途に自動適用しません。
 
 ## 最初の実践と開発方針
 
@@ -35,7 +35,7 @@ development:
 
 ## 次に確かめること
 
-[germen・radix・nemus の関係と elastica の適用方法](issues/20261212_elasticaの適用方法.md)を全体のテーマとし、まず [radix の粒度と組み合わせ方](issues/20261212_radixの粒度と組み合わせ方.md)を、メモの一部だけを Issue にする例から検討します。
+[germen・radix・nemus の関係と elastica の適用方法](issues/20261212_elasticaの適用方法.md)のうち、[規約の継承と調整](issues/20261212_elasticaの適用方法.md#規約の継承と調整)を検討します。
 
 [germen の試行結果](issues/20261212_germenの最小構成とradixの責務境界.md#最小規約に反映した判断)を踏まえ、次の引き継ぎでは、要約を読んだ人が「まだ決まっていないこと」と「あえて決めないこと」を区別できるか確かめます。
 

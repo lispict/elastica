@@ -1,4 +1,4 @@
-# development radix
+# development habitat
 
 仕様、設計意図、制約を管理し、変更時に何を実装し何を確かめるかを特定する。依存は [germen](../../germen/README.md) のみ。メモを経由せずに仕様を記述できる。
 

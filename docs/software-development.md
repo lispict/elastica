@@ -4,7 +4,7 @@
 
 [自己仕様の一覧とレビューの進め方](spec-index.md)から、メモ、設計相談、仕様変更、実装、検証までの仕様候補を辿れます。
 
-[development radix](../radix/development/radix.md) に用途別の規約をまとめています。仕様を書くときは[記述規約](authoring.md)、検査できる範囲を調べるときは[メタモデル](metamodel.md)、作業を引き継ぐときは [PROJECT.md](../PROJECT.md#次に確かめること) を参照してください。
+[development habitat](../radix/development/radix.md) に用途別の規約をまとめています。仕様を書くときは[記述規約](authoring.md)、検査できる範囲を調べるときは[メタモデル](metamodel.md)、作業を引き継ぐときは [PROJECT.md](../PROJECT.md#次に確かめること) を参照してください。
 
 ## 名前の由来
 

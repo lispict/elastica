@@ -1,4 +1,4 @@
-# memory radix
+# memory habitat
 
 AI が以前の経験を参照し、条件の変化に応じて認識を更新するための仮説。依存は [germen](../../germen/README.md) のみ。会話履歴や特定の AI の内部状態に頼らず、別のセッションからも根拠を確認できることを目指す。
 

@@ -10,7 +10,7 @@ elastica は、人間と AI が知識を共有し、使いながら更新して�
 
 [名前の由来](germen/examples/名前の由来.md)から、[生きた根の橋](germen/examples/生きた根の橋.md)へ進んでみてください。橋の観察に新しい発見があったとき、どちらを書き直すでしょうか。
 
-観察記録だけを更新すれば、命名の意図をそのまま残せます。[二枚に分けた経緯](germen/README.md)と、同じ例で[七つの概念を読む](GLOSSARY.md#二枚の文書で読む)ところまで、専用の道具は要りません。
+観察記録だけを更新すれば、命名の意図をそのまま残せます。[二枚に分けた経緯](germen/README.md)と、同じ例で[基本概念を読む](GLOSSARY.md#二枚の文書で読む)ところまで、専用の道具は要りません。
 
 ## 次の対話に何が残るか
 
@@ -22,9 +22,9 @@ elastica は、人間と AI が知識を共有し、使いながら更新して�
 
 ## germen・radix・serta
 
-[germen の最小規約案](germen/README.md)では、専用ツールも radix も使わず、一つの文書を更新する例を示しています。[radix](radix/README.md) は用途ごとに知識の育て方と使い方を定めます。今の目的に合わせて知識を選び、編み合わせたコンテキストを [serta](GLOSSARY.md#serta) と呼びます。
+[germen の最小規約案](germen/README.md)では、専用ツールも radix も使わず、一つの文書を更新する例を示しています。[radix](radix/README.md) は個別に選べる管理規約です。用途ごとに規約を組み合わせて適用条件を定める体系を、ここでは [habitat](GLOSSARY.md#habitat) と呼びます。今の目的に合わせて知識を選び、編み合わせたコンテキストを [serta](GLOSSARY.md#serta) と呼びます。
 
-| radix | 扱うこと |
+| habitat | 扱うこと |
 | --- | --- |
 | [development](radix/development/radix.md) | 仕様と設計意図を結び、実装範囲を確かめる |
 | [notes](radix/notes/radix.md) | 断片的な疑問を整理し、既存の知識に統合する |

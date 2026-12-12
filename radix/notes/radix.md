@@ -1,4 +1,4 @@
-# notes radix
+# notes habitat
 
 思いつきや調査の断片を受け止め、後から使える知識へ整理する。依存は [germen](../../germen/README.md) のみ。初期案として、書き始めに ID、分類、完成した文章を求めない。
 
