@@ -2,11 +2,23 @@
 
 ## プロジェクトの情報と生成文書
 
-ルートの [PROJECT.md](../PROJECT.md) をプロジェクト情報の正本とします。YAML に ID、種類、名前、基本言語、本文に目的と開発方針を書きます。採番の基準は [UTC・秒単位](identity.md) で共通です。[形式の版と移行手順](format-version.md)では、プロジェクト単位で `format_version` を指定する案を検討しています。
+ルートの [PROJECT.md](../PROJECT.md) をプロジェクト情報の正本とします。冒頭の YAML に ID、種類、名前、基本言語、パスや開発設定を、本文に目的と方針の理由を書きます。採番の基準は [UTC・秒単位](identity.md) で共通です。[形式の版と移行手順](format-version.md)では、プロジェクト単位で `format_version` を指定する案を検討しています。
 
 [文書生成の仕様](specs/specification/E-008.md) では、README.md に利用者向けの概要と案内を、AGENTS.md にエージェント向けの作業規約を出力します。現在は設計段階のため、README.md と [AGENTS.md](../AGENTS.md) は手作業で更新します。
 
 Git を使う場合は [PROJECT.md](../PROJECT.md) の `development` に開発規約を書きます。初期案ではブランチ名の完全一致と、末尾の `/*` が空でない接尾部に一致する形式を使います。[版と基準の選び方](lifecycle.md)に従い、レビューや配備の記録は各ブランチの役割と区別します。
+
+### 文書と規約の置き場
+
+[ディレクトリの設定](specs/specification/E-061.md#ディレクトリの設定)は `PROJECT.md` の冒頭で管理します。例えば既存の `handbook/` を使い、規約を `config/elastica/` に置く場合は、次のように指定します。
+
+```yaml
+paths:
+  docs: handbook
+  elastica: config/elastica
+```
+
+このガイドの `docs/` と `elastica/` は標準配置での例です。上の設定なら、Issue は `handbook/issues/`、開発規約の入口は `config/elastica/habitat/development.md` です。設定を変えてもファイルは移動しません。移設時は設定と実際の配置、本文の相対リンクを同じ変更で揃えます。
 
 ### コミットの初期設定案
 
