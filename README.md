@@ -12,13 +12,17 @@ elastica は、人間と AI が知識を共有し、使いながら更新して�
 
 新しい対話で例外が見つかったら、どの条件で答えが変わるかを確かめ、該当する知識を更新します。
 
-## このリポジトリで読めるもの
+## Seed と Root
 
-- [Seed](SEED.md) は、知識がどのような状態にあるとよいかを述べます。
-- [プロジェクト方針](PROJECT.md) は、ここでの実践と管理規約の範囲を定めます。
-- [ソフトウェア開発への適用](docs/software-development.md) は最初の実践例です。[自己仕様](docs/spec-index.md) と [メタモデル](docs/metamodel.md) から、定義、関係、判断の経緯を辿れます。
+[Seed の最小規約案](seed/README.md)では、専用ツールも Root も使わず、一つの文書を更新する例を示しています。[Root](roots/README.md) は、用途に合わせて必要な規約を加えます。
 
-個人知識管理や AI 生命体への適用は今後の探究対象です。それぞれの実践で必要になった規約を試し、共通する原理を見つけていきます。
+| Root | 扱うこと |
+| --- | --- |
+| [Development](roots/development/ROOT.md) | 仕様と設計意図を結び、実装範囲を確かめる |
+| [Notes](roots/notes/ROOT.md) | 断片的な疑問を整理し、既存の知識に統合する |
+| [Memory](roots/memory/ROOT.md) | AI が観測と推測を区別し、新しい根拠で認識を更新する |
+
+[プロジェクト方針](PROJECT.md)に沿って、最初に [ソフトウェア開発](docs/software-development.md) で実践しています。Notes と Memory は検討中です。[自己仕様64件の仕分け](docs/seed-boundary.md)に、原理として残す部分と用途別の制約をまとめました。
 
 ## 道具との関係
 
