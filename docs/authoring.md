@@ -4,9 +4,13 @@
 
 ルートの [PROJECT.md](../PROJECT.md) をプロジェクト情報の正本とします。YAML に ID、種類、名前、基本言語、本文に目的と開発方針を書きます。採番の基準は [UTC・秒単位](identity.md) で共通です。形式の版をどこに記録するかは [ISSUE-004](../issues/ISSUE-004.md) で検討します。
 
-[文書生成の仕様](../specs/specification/E-008.md) では、README.md に利用者向けの概要と案内を、AGENTS.md にエージェント向けの作業規約を出力します。現在は設計段階のため、README.md は手作業で更新します。
+[文書生成の仕様](../specs/specification/E-008.md) では、README.md に利用者向けの概要と案内を、AGENTS.md にエージェント向けの作業規約を出力します。現在は設計段階のため、README.md と [AGENTS.md](../AGENTS.md) は手作業で更新します。
 
 Git を使う場合は [PROJECT.md](../PROJECT.md) の `development` に開発規約を書きます。初期案ではブランチ名の完全一致と、末尾の `/*` が空でない接尾部に一致する形式を使います。[版と基準の選び方](lifecycle.md)に従い、レビューや配備の記録は各ブランチの役割と区別します。
+
+### コミットの初期設定案
+
+Git を使う新規プロジェクトでは `PROJECT.md` に `development.commit_policy: reviewable_units` を初期設定します。例えば、関係型の変更とその使用例・確認条件はまとめ、独立した採番規則の変更は別にコミットします。既存プロジェクトの設定は維持し、未設定なら初期値を自動適用しません。`main` だけを使う方針は elastica 固有です。
 
 ## 新しい ID を発行する
 

@@ -5,6 +5,7 @@ name: elastica
 language: ja
 development:
   version_control: git
+  commit_policy: reviewable_units
   branches:
     main:
       role: integration
@@ -25,5 +26,5 @@ development:
 ## Git での開発規約
 
 - 当面は `main` の既存の作業ツリーで設計と開発を進める。Issue ごとのブランチ、追加の worktree、Merge Request は不要とする。
-- エージェントは差分と参照を確認し、レビューできる変更単位でコミットする。仕様案のコミットと採用の判断は区別する。
+- エージェントは一つの目的に必要な変更をまとめ、差分と参照を確認した時点で、その都度ローカルにコミットする。独立してレビューできる変更は分ける。仕様案のコミットと採用の判断は区別する。
 - 実装は Issue、レビュー記録、確認したコミット、対象 ID と受入条件を照合してから始める。ブランチ名から承認を推定しない。
