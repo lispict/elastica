@@ -4,7 +4,7 @@
 
 [germen と radix の仕分け](germen-boundary.md)は、ここにある仕様を責務ごとに読むための別の切り口です。
 
-## 最初にレビューする流れ
+## メモからビルドまでの仕様案を辿る
 
 1. [自由なメモ](../specs/specification/E-043.md)に疑問を残し、[設計相談](../specs/agent/E-038.md)で採用範囲と保留事項を決める。
 2. [Issue](../specs/development/E-046.md) に変更の背景と対象 ID を記録し、[エージェントが組み立てた差分](../specs/agent/E-048.md)を読む。[合意した範囲だけが反映されたか](../specs/agent/E-056.md)を確かめる。
