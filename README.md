@@ -4,7 +4,7 @@
 
 インドゴムノキの気根を人が導き、年月をかけて川に橋を架ける。elastica という名前は、この [Living Root Bridge](docs/guide/germen/examples/名前の由来.md) に由来します。
 
-elastica は、人間と AI が知識を共有し、使いながら更新していくための知識管理手法です。[elastica — germen](elastica/germen.md) に、その出発点となる考え方を記しています。
+elastica は、人間と AI が知識を共有し、使いながら更新していくための知識管理手法です。出発点は [germen（知識を育てる原理）](elastica/germen.md) です。
 
 ソフトウェア開発では仕様と設計意図を、個人のメモでは問いと調査結果を、AI の記憶では経験と認識の変化を扱います。用途によって手入れの方法が違っても、何を根拠に、どこまで確かだと言えるかは、次の人や AI に残せます。
 
@@ -56,7 +56,7 @@ elastica は、人間と AI が知識を共有し、使いながら更新して�
 
 [適用方法の六つの問い](docs/archive/issues/2026/20261212_elasticaの適用方法.md#六つの問いのまとめ)と[概念と規約の棚卸し](docs/archive/issues/2026/20261212_elasticaの適用方法.md#概念と規約の棚卸し)から、今の規約に至った理由を辿れます。
 
-[elastica が知識の育て方を扱うようになった経緯](docs/concept-history.md)に、差分からの引き継ぎ、知識の整理、規約を組み合わせる solum の原案（旧称 habitat）の背景を残しています。
+[elastica が知識の育て方を扱うようになった経緯](docs/concept-history.md)に、差分からの引き継ぎ、知識の整理、solum（用途別の規約の組み合わせ）の原案（旧称 habitat）の背景を残しています。
 
 - [業務タスクとデータの関係型の採用範囲](docs/archive/issues/2026/ISSUE-001.md)
 - [ID の発行](docs/archive/issues/2026/ISSUE-005.md)と[参照先の表示](docs/archive/issues/2026/ISSUE-002.md)

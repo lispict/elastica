@@ -10,11 +10,11 @@
 
 | 問い | この例での答え |
 | --- | --- |
-| [germen](../elastica/germen.md) で何を守るか | 採用した範囲と保留した点を、要約した後も区別する。 |
-| [nemus](guide/概念と実例.md#nemus) の範囲はどこか | 仕様と判断の経緯を一緒に維持する。別管理の CLI の実装は版を指定して参照する。 |
-| [solum](../elastica/solum/development/README.md) はどれか | 開発の判断を引き継ぐので development を使う。 |
-| [radix](../elastica/radix/README.md) の何を使うか | Issue の判断キーと対象版を照合し、実装してよい範囲を確かめる。 |
-| [serta](guide/概念と実例.md#serta) に何を渡すか | [E-040](specs/開発の進め方/実装への引き継ぎ.md#ワーカーへの引き継ぎ情報) に沿って対象、版、判断と根拠を選ぶ。過去の全 Issue を毎回渡す必要はない。 |
+| [germen（知識を育てる原理）](../elastica/germen.md) で何を守るか | 採用した範囲と保留した点を、要約した後も区別する。 |
+| [nemus（知識体系）](guide/概念と実例.md#nemus) の範囲はどこか | 仕様と判断の経緯を一緒に維持する。別管理の CLI の実装は版を指定して参照する。 |
+| [solum（用途別の規約の組み合わせ）](../elastica/solum/development/README.md) はどれか | 開発の判断を引き継ぐので development を使う。 |
+| [radix（個別の管理規約）](../elastica/radix/README.md) の何を使うか | Issue の判断キーと対象版を照合し、実装してよい範囲を確かめる。 |
+| [serta（目的に応じて編んだ文脈）](guide/概念と実例.md#serta) に何を渡すか | [E-040](specs/開発の進め方/実装への引き継ぎ.md#ワーカーへの引き継ぎ情報) に沿って対象、版、判断と根拠を選ぶ。過去の全 Issue を毎回渡す必要はない。 |
 
 ## germen に抽出する部分
 
