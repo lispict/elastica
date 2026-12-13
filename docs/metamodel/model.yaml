@@ -57,6 +57,7 @@ records:
       - {name: key, type: text}
       - {name: targets, type: text, many: true}
       - {name: revision, type: text}
+      - {name: base, type: text, optional: true}
       - {name: scope, type: text}
       - {name: outcome, type: text}
       - {name: reason, type: text}
