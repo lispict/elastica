@@ -39,7 +39,7 @@
 
 ## 開発規約から仕様を辿る
 
-[開発用の radix](../elastica/radix/development.md) の `references` に規約 ID と節名を記す。プロジェクト固有の仕様との対応は、任意の [radix-specs.yaml](metamodel/radix-specs.yaml) に `規約ID: [仕様ID]` として記す。対応がない場合は省略する。旧形式の `references[].specs` と同じ規約に二重指定しない。例えば `issue` 節から [E-046](specs/開発の進め方/Issueの起票と作業場所.md#プロジェクト内の-issue) の記録方法と [E-047](specs/開発の進め方/仕様のレビューと採否.md#issue-の終了と仕様の採用) の採否の扱いを辿れる。ファイル名や表示名が変わっても ID を保つ。本文の相対リンクは読者のために維持する。
+[各 radix](../elastica/radix/README.md) の `references` に規約 ID と節名を記す。プロジェクト固有の仕様との対応は、任意の [radix-specs.yaml](metamodel/radix-specs.yaml) に `規約ID: [仕様ID]` として記す。対応がない場合は省略する。旧形式の `references[].specs` と同じ規約に二重指定しない。例えば `issue` 節から [E-046](specs/開発の進め方/Issueの起票と作業場所.md#プロジェクト内の-issue) の記録方法と [E-047](specs/開発の進め方/仕様のレビューと採否.md#issue-の終了と仕様の採用) の採否の扱いを辿れる。ファイル名や表示名が変わっても ID を保つ。本文の相対リンクは読者のために維持する。
 
 これは開発規約の参照索引で、仕様要素同士の `relationships` とは別に数える。参照があるだけで承認や変更影響を推定しない。専用の識別子を各段落に発行する必要はない。
 

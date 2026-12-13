@@ -19,12 +19,12 @@ uses:
 | 作業 | 参照する radix |
 | --- | --- |
 | ID を引き継ぐか新しく付けるか判断する | [identity](../radix/identity.md#identity) |
-| 既存の ID から参照先を確かめる | [reference](../radix/identity.md#reference) |
-| 仕様を記述する | [specification](../radix/development.md#specification) |
-| 課題と提案の経緯を追う | [issue](../radix/development.md#issue) |
-| 採用した範囲と版を確かめる | [review](../radix/development.md#review) |
-| 影響を受ける仕様を探す | [impact](../radix/development.md#impact) |
-| 作業を別の人や AI に渡す | [handoff](../radix/development.md#handoff) と下記の [serta](#serta) |
+| 既存の ID から参照先を確かめる | [reference](../radix/reference.md#reference) |
+| 仕様を記述する | [specification](../radix/specification.md#specification) |
+| 課題と提案の経緯を追う | [issue](../radix/issue.md#issue) |
+| 採用した範囲と版を確かめる | [review](../radix/review.md#review) |
+| 影響を受ける仕様を探す | [impact](../radix/impact.md#impact) |
+| 作業を別の人や AI に渡す | [handoff](../radix/handoff.md#handoff) と下記の [serta](#serta) |
 
 ## serta
 

@@ -4,7 +4,7 @@
 
 ## 規約を ID で辿る
 
-用途ごとの組み合わせ（solum）の `uses` にある ID を、各規約の `references` で探す。`section` が適用する節を示す。改名や移動だけなら ID を保つ。
+一つの radix を一つの Markdown ファイルに置く。用途ごとの組み合わせ（solum）の `uses` にある ID を、各規約の `references` で探す。`section` が適用する節を示す。改名や移動だけなら ID を保つ。
 
 ## 規約の継承を解決する時点
 

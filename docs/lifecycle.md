@@ -6,7 +6,7 @@
 
 [germen](guide/germen/README.md) では、今使える答え、その適用条件、判断が変わった経緯を区別する。新しい観測で説明を直しても、以前の観測が無効になるとは限らない。メモで未解決の問いを残すために開発用の状態名を付ける必要はない。
 
-開発では [issue](../elastica/radix/development.md#issue) が作業の進行、[review](../elastica/radix/development.md#review) が確認済みの版と採用範囲を扱う。規約の更新では [継承元の採用版](authoring.md#規約の継承元と手元の変更) を別に記録する。Issue を閉じても、仕様の承認、規約の更新、配備は進まない。
+開発では [issue](../elastica/radix/issue.md#issue) が作業の進行、[review](../elastica/radix/review.md#review) が確認済みの版と採用範囲を扱う。規約の更新では [継承元の採用版](authoring.md#規約の継承元と手元の変更) を別に記録する。Issue を閉じても、仕様の承認、規約の更新、配備は進まない。
 
 ## ID、版、基準を分ける
 
