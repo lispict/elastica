@@ -129,7 +129,7 @@ Issue の `targets` は変更の対象を示します。仕様側からは対象
 
 ## 提案ごとの判断を残す
 
-[ISSUE-003](issues/ISSUE-003.md) では、Issue の YAML に任意の `decisions` 一覧を置きます。[ISSUE-002](archive/issues/2026/ISSUE-002.md) に実際の判断を記録した例があります。背景と比較は本文に残し、判断と理由は各項目に一度だけ書きます。
+[ISSUE-003](archive/issues/2026/ISSUE-003.md) では、Issue の YAML に任意の `decisions` 一覧を置きます。[ISSUE-002](archive/issues/2026/ISSUE-002.md) に実際の判断を記録した例があります。背景と比較は本文に残し、判断と理由は各項目に一度だけ書きます。
 
 | 項目 | 読み方 |
 | --- | --- |
