@@ -29,7 +29,7 @@ elastica の原理、管理規約、自己仕様とその判断の経緯を一�
 | --- | --- |
 | 知識の扱い方 | [開発用の habitat](elastica/habitat/development.md) で作業に合う [radix](elastica/radix/README.md) を選ぶ |
 | 仕様とモデル形式 | [自己仕様](docs/specs/) と [メタモデル](docs/metamodel/)。[仕様一覧](docs/spec-index.md)から対象を探す |
-| 疑問や提案、採否の理由 | [メモ](docs/notes/inbox/) と [Issue](docs/issues/)。[記述規約](docs/authoring.md)に沿って更新する |
+| 疑問や提案、採否の理由 | [メモ](docs/notes/inbox/) と [進行中の Issue](docs/issues/)、[保管した経緯](docs/archive/issues/)。[記述規約](docs/authoring.md)に沿って更新する |
 
 [プロジェクト単位の検査](docs/metamodel.md#プロジェクト単位の検査)は、このファイルの [`paths`](docs/specs/specification/E-061.md#ディレクトリの設定) から文書と規約を探し、仕様・Issue・開発規約の ID 参照を照合します。
 
@@ -63,7 +63,7 @@ elastica の原理、管理規約、自己仕様とその判断の経緯を一�
 
 | 進行中の論点 | 分かったこと | 残る判断 |
 | --- | --- | --- |
-| [現在の作業と履歴](docs/issues/20261212-102218-HMHVFNRQDY.md#同じ仕様のどこまでを引き継ぐか) | 同じ仕様の中でも採用と保留は分かれる | [日常の操作](docs/lifecycle.md#日常の操作)で履歴を追加しても現行の影響候補や集計対象が変わらないか。物理移動は保留 |
+| [現在の作業と履歴](docs/issues/20261212-102218-HMHVFNRQDY.md#同じ仕様のどこまでを引き継ぐか) | 同じ仕様の中でも採用と保留は分かれる | [日常の操作](docs/lifecycle.md#日常の操作)で履歴を追加しても現行の影響候補や集計対象が変わらないか。完了9件は[保管済み](docs/issues/20261212-102218-HMHVFNRQDY.md#完了した9件の保管) |
 | [形式の版管理](docs/issues/ISSUE-004.md#自己仕様の履歴で比較したこと) | 内容の改訂と記述規則の変更を履歴から区別できる | [同じ版の定義を使う案](docs/format-version.md#何の版を知りたいか)で進めるか、形式番号を導入するか |
 
 ## 判断の経緯
