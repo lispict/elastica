@@ -1,6 +1,20 @@
 # 64要素から germen の境界を探る
 
-対象は elastica の `656ed5d7ab2ac62886e18756c8eb23f370af0979` にある[自己仕様](spec-index.md)。ここでの分類は、各要素を読んで最初に検討する論点を一つずつ選んだもの。既存の ID、主所属、関係、採否は維持する。
+初回の分類対象は elastica の `656ed5d7ab2ac62886e18756c8eb23f370af0979` にある[自己仕様](spec-index.md)。ここでの分類は、各要素を読んで最初に検討する論点を一つずつ選んだもの。既存の ID、主所属、関係、採否は維持する。
+
+## 現在の自己仕様をどう読むか
+
+年別保管後の elastica `b0cd1906ca6f867c07cf0bf8dbeba8a2dbbd4495` を 検証用CLI `［非公開の検証版031］` で読み、下の二表の対象 ID と照合した。64件すべてが一度ずつ現れる。仕様全体の承認は E-003 の1件で、残る63件は提案中。個々の判断は[保管した Issue](lifecycle.md#一覧と履歴を読み分ける試行)から辿る。
+
+例えば「次の担当者は何を実装してよいか」を考えると、同じ仕様から次の五つを読み分けられる。
+
+| 問い | この例での答え |
+| --- | --- |
+| [germen](../elastica/germen.md) で何を守るか | 採用した範囲と保留した点を、要約した後も区別する。 |
+| [nemus](../elastica/GLOSSARY.md#nemus) の範囲はどこか | 仕様と判断の経緯を一緒に維持する。別管理の CLI の実装は版を指定して参照する。 |
+| [habitat](../elastica/habitat/development.md) はどれか | 開発の判断を引き継ぐので development を使う。 |
+| [radix](../elastica/radix/README.md) の何を使うか | Issue の判断キーと対象版を照合し、実装してよい範囲を確かめる。 |
+| [serta](../elastica/GLOSSARY.md#serta) に何を渡すか | [E-040](specs/agent/E-040.md) に沿って対象、版、判断と根拠を選ぶ。過去の全 Issue を毎回渡す必要はない。 |
 
 ## germen に抽出する部分
 
