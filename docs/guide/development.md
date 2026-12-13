@@ -1,6 +1,6 @@
 # development の適用例
 
-[用途別の規約](../../elastica/solum/development.md)
+[用途別の規約](../../elastica/solum/development/README.md)
 
 ## 確認例
 

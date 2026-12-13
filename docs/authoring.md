@@ -24,7 +24,7 @@ paths:
   elastica: config/elastica
 ```
 
-このガイドの `docs/` と `elastica/` は標準配置での例です。上の設定なら、Issue は `handbook/issues/`、開発規約の入口は `config/elastica/solum/development.md` です。設定を変えてもファイルは移動しません。移設時は設定と実際の配置、本文の相対リンクを同じ変更で揃えます。
+このガイドの `docs/` と `elastica/` は標準配置での例です。上の設定なら、Issue は `handbook/issues/`、開発規約の入口は `config/elastica/solum/development/README.md` です。設定を変えてもファイルは移動しません。移設時は設定と実際の配置、本文の相対リンクを同じ変更で揃えます。
 
 ### 規約の継承元と手元の変更
 

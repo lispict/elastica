@@ -1,0 +1,27 @@
+---
+id: 20261212-194006-P01Q7QGX2W
+uses:
+  - 20261213-020037-88R3TC6JV8  # identity
+  - 20261213-020037-BPTC9GS17F  # reference
+  - 20261212-194006-2KECWC0YZ0  # specification
+  - 20261212-194006-XB652GKPPW  # issue
+  - 20261212-194006-Y531AFYNR1  # review
+  - 20261212-194006-WJDKWHMWB3  # impact
+  - 20261212-194006-62MK13VJYF  # handoff
+---
+
+# development solum
+
+仕様、設計意図、制約を管理し、変更時に何を実装し何を確かめるかを特定する。germen を土台に、作業に応じて以下の規約を選ぶ。メモを経由せずに仕様を記述できる。
+
+## 適用する規約
+
+| 作業 | 参照する radix |
+| --- | --- |
+| ID を引き継ぐか新しく付けるか判断する | [identity](../../radix/identity.md#identity) |
+| 既存の ID から参照先を確かめる | [reference](../../radix/reference.md#reference) |
+| 仕様を記述する | [specification](radix/specification.md#specification) |
+| 課題と提案の経緯を追う | [issue](../../radix/issue.md#issue) |
+| 採用した範囲と版を確かめる | [review](../../radix/review.md#review) |
+| 影響を受ける仕様を探す | [impact](../../radix/impact.md#impact) |
+| 作業を別の人や AI に渡す | [handoff](../../radix/handoff.md#handoff) と[開発時の追加条件](customizations/handoff.md#serta) |

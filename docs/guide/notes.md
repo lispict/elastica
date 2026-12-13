@@ -1,6 +1,6 @@
 # notes の適用例
 
-[用途別の規約](../../elastica/solum/notes.md)
+[用途別の規約](../../elastica/solum/notes/README.md)
 
 ## 確認例
 
