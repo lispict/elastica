@@ -4,14 +4,14 @@
 
 ## 一つの関係を読む
 
-[E-041](specs/agent/E-041.md) は `task` で、入力として [E-040](specs/agent/E-040.md) を指定している。[model.yaml](metamodel/model.yaml) の `element` は `relationships` を省略可能な `edge` のリストと定義する。各 `edge` に必要な値は `type` と `target`。読取器は `reads` の定義を引き、始点の `task` と終点の `data` をそれぞれ許容集合と照合する。要素 ID は YAML から読み、名前と本文は Markdown から取得する。
+[E-041](specs/開発の進め方/実装への引き継ぎ.md#確認済みの仕様に沿って実装する) は `task` で、入力として [E-040](specs/開発の進め方/実装への引き継ぎ.md#ワーカーへの引き継ぎ情報) を指定している。[model.yaml](metamodel/model.yaml) の `element` は `relationships` を省略可能な `edge` のリストと定義する。各 `edge` に必要な値は `type` と `target`。読取器は `reads` の定義を引き、始点の `task` と終点の `data` をそれぞれ許容集合と照合する。要素 ID は YAML から読み、名前と本文は Markdown から取得する。
 
 | データ | 何を定義するか | 根拠 |
 | --- | --- | --- |
-| `records.element`、`records.edge`（名前で検索） | 項目と型、必須・省略可、単一・複数 | [E-002](specs/specification/E-002.md)、[E-005](specs/specification/E-005.md)、[E-045](specs/specification/E-045.md) |
+| `records.element`、`records.edge`（名前で検索） | 項目と型、必須・省略可、単一・複数 | [E-002](specs/仕様の基本/業務とシステムの対応.md#仕様要素)、[E-005](specs/仕様の基本/業務とシステムの対応.md#意味的関係)、[E-045](specs/仕様の基本/プロジェクト設定と仕様の読み込み.md#仕様ファイルの記述規約) |
 | `kinds`、`decisions` | 種別、判断状態の語彙 | [記述規約](authoring.md#初期の記述規約) |
-| `relations` | ラベル、許可する始点と終点。両集合の全組合せを許す | [E-013](specs/verification/E-013.md)、[関係型](relationships.md) |
-| [domains.yaml](metamodel/domains.yaml) | このプロジェクトで選べる主所属。共通の種別定義から分離 | [E-004](specs/specification/E-004.md) |
+| `relations` | ラベル、許可する始点と終点。両集合の全組合せを許す | [E-013](specs/検証/参照エラーの診断.md#参照整合性ルール)、[関係型](relationships.md) |
+| [domains.yaml](metamodel/domains.yaml) | このプロジェクトで選べる主所属。共通の種別定義から分離 | [E-004](specs/仕様の基本/業務とシステムの対応.md#主所属と共有要素) |
 
 `record` や `reads` は定義内の語彙で、仕様 ID とは用途が異なる。今回の試作では各語彙への独立 ID の発行や、語彙の改名を自動追跡する仕組みは試していない。
 
@@ -39,7 +39,7 @@
 
 ## 開発規約から仕様を辿る
 
-[開発用の radix](../elastica/radix/development.md) の YAML に、節名と対応する自己仕様の ID を `references` として記す。例えば `issue` 節から [E-046](specs/development/E-046.md) の記録方法と [E-047](specs/development/E-047.md) の採否の扱いを辿れる。ファイル名や表示名が変わっても ID を保つ。本文の相対リンクは読者のために維持する。
+[開発用の radix](../elastica/radix/development.md) の YAML に、節名と対応する自己仕様の ID を `references` として記す。例えば `issue` 節から [E-046](specs/開発の進め方/Issueの起票と作業場所.md#プロジェクト内の-issue) の記録方法と [E-047](specs/開発の進め方/仕様のレビューと採否.md#issue-の終了と仕様の採用) の採否の扱いを辿れる。ファイル名や表示名が変わっても ID を保つ。本文の相対リンクは読者のために維持する。
 
 これは開発規約の参照索引で、仕様要素同士の `relationships` とは別に数える。参照があるだけで承認や変更影響を推定しない。専用の識別子を各段落に発行する必要はない。
 
@@ -55,8 +55,8 @@ elastica のルートで、隣に置いた 検証用CLI の読取実験を実行
 
 | 対象 | 検査する条件 | 確認できないこと |
 | --- | --- | --- |
-| [E-061](specs/specification/E-061.md)・`paths` | プロジェクトの基本項目、指定したブランチの役割、形式の版、文書と規約の相対パス。省略したキーだけ標準値を使い、プロジェクト外の参照を拒否する | 作業方針やディレクトリ選択の妥当性、[異なる版の意味の互換性](format-version.md#互換性をどう確かめるか) |
-| [E-003](specs/specification/E-003.md) | プロジェクト・主所属・仕様・Issue・habitat・radix の間の ID 重複 | メモとの重複、台帳から削除された ID の再利用 |
+| [E-061](specs/仕様の基本/プロジェクト設定と仕様の読み込み.md#プロジェクト情報)・`paths` | プロジェクトの基本項目、指定したブランチの役割、形式の版、文書と規約の相対パス。省略したキーだけ標準値を使い、プロジェクト外の参照を拒否する | 作業方針やディレクトリ選択の妥当性、[異なる版の意味の互換性](format-version.md#互換性をどう確かめるか) |
+| [E-003](specs/仕様の基本/IDと正本の管理.md#プロジェクト内の識別と同一性) | プロジェクト・主所属・仕様・Issue・habitat・radix の間の ID 重複 | メモとの重複、台帳から削除された ID の再利用 |
 | `issue`・`issue_decision` | `targets` は仕様に解決できる。判断キーは Issue 内で一意。判断対象は親の対象に含まれ、1件以上。採否は[記述規約](authoring.md#提案ごとの判断を残す)の3値。対象版は40桁または64桁の小文字16進表記 | コミットの実在、当時の仕様内容、採否の妥当性。判断未記録と保留は区別する |
 | `retirement` | [試験用の廃止記録](lifecycle.md#仕様を廃止置換する)と台帳の ID、起点の Issue の対象、日時、理由、版の書式、置換先を照合。現役との重複を拒否し、廃止済み仕様への Issue の履歴参照を許す | 旧版の実在、台帳からの削除、置換先の意味 |
 | `radix_reference` | 開発規約のレベル2見出しと `section` が一対一で、各 `specs` に既存の仕様 ID が1件以上ある | 参照先の意味が節の内容に合っているか、本文のリンクと同じ対象を指すか |

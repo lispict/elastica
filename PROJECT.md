@@ -31,7 +31,7 @@ elastica の原理、管理規約、自己仕様とその判断の経緯を一�
 | 仕様とモデル形式 | [自己仕様](docs/specs/) と [メタモデル](docs/metamodel/)。[仕様一覧](docs/spec-index.md)から対象を探す |
 | 疑問や提案、採否の理由 | [メモ](docs/notes/inbox/) と [作業一覧](docs/lifecycle.md#一覧と履歴を読み分ける試行)、[保管した経緯](docs/archive/issues/)。[記述規約](docs/authoring.md)に沿って更新する |
 
-[プロジェクト単位の検査](docs/metamodel.md#プロジェクト単位の検査)は、このファイルの [`paths`](docs/specs/specification/E-061.md#ディレクトリの設定) から文書と規約を探し、仕様・Issue・開発規約の ID 参照を照合します。
+[プロジェクト単位の検査](docs/metamodel.md#プロジェクト単位の検査)は、このファイルの [`paths`](docs/specs/仕様の基本/プロジェクト設定と仕様の読み込み.md#ディレクトリの設定) から文書と規約を探し、仕様・Issue・開発規約の ID 参照を照合します。
 
 ## このプロジェクトで知識を更新する
 
@@ -59,7 +59,7 @@ elastica の原理、管理規約、自己仕様とその判断の経緯を一�
 
 ## 次に確かめること
 
-次の引き継ぎで、前の会話を読まずに **何を、どの版で、どこまで変更できるか** を説明できるか試します。[引き継ぎの例](elastica/habitat/development.md#抽出例関係差分の表示方法を確認する)を渡し、[確認条件](docs/specs/agent/E-042.md)に照らします。判断に足りなかった根拠は[元のメモ](docs/notes/inbox/context-extraction.md#残る問い)に戻します。
+次の引き継ぎで、前の会話を読まずに **何を、どの版で、どこまで変更できるか** を説明できるか試します。[引き継ぎの例](elastica/habitat/development.md#抽出例関係差分の表示方法を確認する)を渡し、[確認条件](docs/specs/開発の進め方/実装への引き継ぎ.md#別のセッションでも作業を開始できる)に照らします。判断に足りなかった根拠は[元のメモ](docs/notes/inbox/context-extraction.md#残る問い)に戻します。
 
 ## 現在の作業と履歴
 
