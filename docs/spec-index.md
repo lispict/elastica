@@ -13,6 +13,46 @@
 
 ここには検討中の案も含まれます。**今の作業手順**は [PROJECT.md](../PROJECT.md)、**個別の提案の採否**は [Issue の判断記録](authoring.md#提案ごとの判断を残す)で確認してください。
 
+## テーマから探す
+
+一緒に読んで判断する仕様をまとめました。左から順に読むと、作業の目的から確認条件まで辿れます。各リンクで編集対象の定義を開けます。
+
+### 仕様の基本
+
+| テーマ | 読む順序 |
+| --- | --- |
+| 業務とシステムの対応 | [業務とシステムの対応を記述する](specs/specification/E-001.md) → [仕様要素](specs/specification/E-002.md) → [主所属と共有要素](specs/specification/E-004.md) → [意味的関係](specs/specification/E-005.md) → [業務タスクからシステムが支援する範囲を特定できる](specs/specification/E-059.md) |
+| IDと正本の管理 | [情報の正本と参照](specs/specification/E-009.md) → [プロジェクト内の識別と同一性](specs/specification/E-003.md) → [改名や移動の後も参照を解決できる](specs/specification/E-010.md) |
+| プロジェクト設定と仕様の読み込み | [プロジェクト情報](specs/specification/E-061.md) → [仕様ファイルの記述規約](specs/specification/E-045.md) → [仕様の読込と参照解決](specs/specification/E-007.md) → [形式移行後も仕様の内容を維持できる](specs/verification/形式移行後も仕様の内容を維持できる.md) |
+| メモから仕様への整理 | [自由記述のメモ](specs/specification/E-043.md) → [メモを仕様候補に育てる](specs/specification/E-044.md) → [確定度と形式化の区別](specs/specification/E-006.md) → [メモから合意した範囲だけを仕様候補にできる](specs/agent/E-056.md) → [メモが書きかけでも仕様を検証できる](specs/specification/E-058.md) |
+
+### 開発の進め方
+
+| テーマ | 読む順序 |
+| --- | --- |
+| Issueの起票と作業場所 | [変更の目的を Issue に記録する](specs/development/E-029.md) → [プロジェクト内の Issue](specs/development/E-046.md) → [選択した仕様から Issue を起票する](specs/development/E-031.md) → [Issue の作業場所を用意する](specs/development/E-030.md) → [並行作業中に対象の Issue と作業場所を識別できる](specs/development/E-060.md) |
+| 設計相談と仕様変更案 | [設計セッションを開始する](specs/agent/E-037.md) → [設計の選択肢を議論する](specs/agent/E-038.md) → [対話から仕様変更案を組み立てる](specs/agent/E-048.md) → [仕様変更案をコミットする](specs/agent/E-039.md) |
+| 仕様のレビューと採否 | [実装前に仕様差分をレビューする](specs/development/E-032.md) → [仕様レビューの記録](specs/development/E-033.md) → [Issue の終了と仕様の採用](specs/development/E-047.md) → [一部だけ採用した提案の経緯を確認できる](specs/development/E-050.md) |
+| 実装への引き継ぎ | [ワーカーへの引き継ぎ情報](specs/agent/E-040.md) → [確認済みの仕様に沿って実装する](specs/agent/E-041.md) → [別のセッションでも作業を開始できる](specs/agent/E-042.md) |
+| 実装レビューとビルド | [Merge Request で実装をレビューする](specs/development/E-034.md) → [マージとビルド結果の確認](specs/development/E-035.md) → [ビルドから変更理由まで遡れる](specs/development/E-036.md) |
+| 現在の作業と変更履歴 | [仕様と開発活動の状態を分ける](specs/specification/E-054.md) → [現在の作業と履歴の参照範囲](specs/specification/20261212-102218-N1B3Z6GPCA.md) → [履歴を残して現在の作業を絞り込める](specs/specification/20261212-102218-TPY53RHM58.md) → [仕様から変更の経緯を調べる](specs/visualization/E-021.md) → [仕様から変更の経緯と現在の作業を辿る](specs/visualization/E-049.md) |
+
+### 検証
+
+| テーマ | 読む順序 |
+| --- | --- |
+| 構造検証と仕様書の生成 | [CLI による構造検証](specs/verification/E-012.md) → [構造エラーと警告の扱い](specs/verification/E-051.md) → [仕様書の生成](specs/specification/E-008.md) → [修正後の再検証と文書出力](specs/verification/E-017.md) |
+| 参照エラーの診断 | [参照整合性ルール](specs/verification/E-013.md) → [参照整合性検証](specs/verification/E-014.md) → [参照切れの診断](specs/verification/E-015.md) → [参照切れから修正箇所を特定できる](specs/verification/E-016.md) → [参照先の種別違いを識別できる](specs/verification/E-055.md) |
+| 変更の影響範囲 | [変更後に再確認する](specs/verification/E-011.md) → [変更の影響を辿る条件](specs/verification/E-053.md) → [変更影響の探索](specs/verification/E-019.md) → [ルール変更の再確認候補を特定できる](specs/verification/E-020.md) |
+| 検証結果とテスト記録 | [判定の再現性と検証記録](specs/verification/E-018.md) → [テストの実行記録](specs/verification/E-052.md) → [旧版の成功と現行版の未実行を区別できる](specs/verification/E-057.md) |
+
+### 可視化
+
+| テーマ | 読む順序 |
+| --- | --- |
+| Radialの表示形式 | [Unified Radial による全体表示](specs/visualization/E-022.md) → [Split Radial による領域間の比較](specs/visualization/E-023.md) → [Focus Radial による対象の絞り込み](specs/visualization/E-024.md) |
+| Radialの切り替えと経路の追跡 | [表示形式と区画と強調の独立性](specs/visualization/E-025.md) → [統合表示と分割表示の連続的な切り替え](specs/visualization/E-026.md) → [線の束ね方と影響経路の区別](specs/visualization/E-027.md) → [表示を切り替えても調査を継続できる](specs/visualization/E-028.md) |
+
 ## メモからビルドまでの仕様案を辿る
 
 1. [自由なメモ](specs/specification/E-043.md)に疑問を残し、[設計相談](specs/agent/E-038.md)で採用範囲と保留事項を決める。
