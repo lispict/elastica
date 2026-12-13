@@ -73,6 +73,6 @@ elastica の原理、管理規約、自己仕様とその判断の経緯を一�
 [elastica が知識の育て方を扱うようになった経緯](docs/concept-history.md)に、差分からの引き継ぎ、知識の整理、規約を組み合わせる habitat 案の背景を残しています。
 
 - [業務タスクとデータの関係型の採用範囲](docs/issues/ISSUE-001.md)
-- [ID の発行](docs/issues/ISSUE-005.md)と[参照先の表示](docs/issues/ISSUE-002.md)
+- [ID の発行](docs/issues/ISSUE-005.md)と[参照先の表示](docs/archive/issues/2026/ISSUE-002.md)
 - [提案ごとの採否と理由の記録](docs/issues/ISSUE-003.md)
 - [メタモデルの宣言と検査処理の境界](docs/issues/20261212_メタモデルの自己記述とブートストラップ.md)

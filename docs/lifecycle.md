@@ -113,7 +113,7 @@ retirements:
 | 仕様 ID → 経緯 | `targets` に含む Issue ID の重複なしの集合 | 同じ Issue 群。本文での言及や判断ごとの対象だけからは作らない |
 | Issue ID と判断キー → 判断の位置 | Issue の位置と一致する `decisions[].key` | 採否、対象範囲、レビュー対象版、理由は該当する原文で確認する |
 
-例えば E-048 から [ISSUE-002](issues/ISSUE-002.md) と [ISSUE-005](issues/ISSUE-005.md) を引く。前者の `display-names` は採用、`aliases` は見送り。同じ Issue にある二つの判断を区別し、参照中の版と判断に書かれた `revision` も区別する。判断キーの一意性は Issue 内で確認する。
+例えば E-048 から [ISSUE-002](archive/issues/2026/ISSUE-002.md) と [ISSUE-005](issues/ISSUE-005.md) を引く。前者の `display-names` は採用、`aliases` は見送り。同じ Issue にある二つの判断を区別し、参照中の版と判断に書かれた `revision` も区別する。判断キーの一意性は Issue 内で確認する。
 
 対象は一つのプロジェクトの一つの版に限定する。対象版の `paths.docs` と `paths.elastica` を使い、文書と規約の定義を集める。主所属のように別の台帳で管理する ID も重複検査に含める。廃止 ID は再利用を防ぐために照合し、現行の定義として返さない。本文の参照、コード例、生成物は定義に数えない。
 
