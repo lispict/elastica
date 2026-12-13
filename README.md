@@ -1,8 +1,17 @@
 # elastica
 
-**知識を増やすのではなく、知識体系を育てる。**
+**Build by growing.**
+
+インドゴムノキの気根を人が導き、年月をかけて川に橋を架ける。elastica という名前は、この [Living Root Bridge](docs/guide/germen/examples/名前の由来.md) に由来します。
 
 elastica は、人間と AI が知識を共有し、使いながら更新していくための知識管理手法です。[elastica — germen](elastica/germen.md) に、その出発点となる考え方を記しています。
+
+ソフトウェア開発では仕様と設計意図を、個人のメモでは問いと調査結果を、AI の記憶では経験と認識の変化を扱います。用途によって手入れの方法が違っても、何を根拠に、どこまで確かだと言えるかは、次の人や AI に残せます。
+
+## 導入する
+
+- **一つの問いから始める**　[原理](elastica/germen.md)を読み、今ある文書で試せます。
+- **プロジェクトで使う**　[導入手順](docs/guide/導入.md)に沿って共有規約を置き、プロジェクト固有の方針を決めます。CLI で検査するときだけ必要になるファイルも説明しています。
 
 ## 一枚から始める
 
@@ -12,9 +21,9 @@ elastica は、人間と AI が知識を共有し、使いながら更新して�
 
 ## 二枚の文書で試す
 
-[名前の由来](elastica/germen/examples/名前の由来.md)から、[生きた根の橋](elastica/germen/examples/生きた根の橋.md)へ進んでみてください。橋の観察に新しい発見があったとき、どちらを書き直すでしょうか。
+[名前の由来](docs/guide/germen/examples/名前の由来.md)から、[生きた根の橋](docs/guide/germen/examples/生きた根の橋.md)へ進んでみてください。橋の観察に新しい発見があったとき、どちらを書き直すでしょうか。
 
-観察記録だけを更新すれば、命名の意図をそのまま残せます。[二枚に分けた経緯](elastica/germen/README.md)と、同じ例で[基本概念を読む](elastica/GLOSSARY.md#二枚の文書で読む)ところまで、専用の道具は要りません。
+観察記録だけを更新すれば、命名の意図をそのまま残せます。[二枚に分けた経緯](docs/guide/germen/README.md)と、同じ例で[基本概念を読む](docs/guide/概念と実例.md#二枚の文書で読む)ところまで、専用の道具は要りません。
 
 ## 次の対話に何が残るか
 
@@ -29,15 +38,29 @@ elastica は、人間と AI が知識を共有し、使いながら更新して�
 | したいこと | 読むところ |
 | --- | --- |
 | 既存の資料から始める | [正本を移さずに導入した例](docs/archive/issues/2026/20261212_nemusの最小構成と知識体系の境界.md#既存プロジェクトへの導入試行) |
-| メモの一部だけ答えが出た | [残った問いを消さずに整理した二つの例](elastica/solum/notes.md#既存のメモで試したこと) |
-| 過去の調査をもう一度使う | [再利用できた観測と、変わっていた保存場所](elastica/solum/memory.md#過去の観測を今回も使えるか) |
+| メモの一部だけ答えが出た | [残った問いを消さずに整理した二つの例](docs/guide/notes.md#既存のメモで試したこと) |
+| 過去の調査をもう一度使う | [再利用できた観測と、変わっていた保存場所](docs/guide/memory.md#過去の観測を今回も使えるか) |
 | 仕様変更を別の人や AI に引き継ぐ | [差分だけでは分からない採用範囲](elastica/solum/development.md#差分から漏れるものを確かめる) |
-| 用途に合う規約を選ぶ | [規約の組み合わせと適用例](elastica/radix/README.md) |
-| 次の人や AI に必要な部分を渡す | [同じ知識から目的に応じて抜き出す例](elastica/germen/README.md#serta) |
-| elastica 自身の開発を再開する | [このプロジェクトの正本と作業方針](PROJECT.md)・[次に確かめること](PROJECT.md#次に確かめること) |
+| 用途に合う規約を選ぶ | [規約の選び方](elastica/radix/README.md)・[組み合わせの例](docs/guide/規約の組み合わせ.md) |
+| 次の人や AI に必要な部分を渡す | [同じ知識から目的に応じて抜き出す例](docs/guide/germen/README.md#serta) |
+| elastica 自身の開発を再開する | [このプロジェクトの正本と作業方針](PROJECT.md)・[次に確かめること](docs/guide/development.md#次に確かめること) |
 
 ## 道具との関係
 
 このリポジトリには原理、規約、適用例とその記録を置きます。テキストを読み書きできれば実践を始められます。検証を補助する **検証用CLI** は独立したリポジトリで開発します。Radial は知識のつながりを人間が探索するための表現です。
 
-**Build by growing.**
+## 自己適用の記録
+
+[仕様一覧](docs/spec-index.md) · [自己仕様の仕分け](docs/germen-boundary.md) · [作業と履歴](docs/lifecycle.md) · [版と互換性](docs/format-version.md) · [検査範囲](docs/metamodel.md)
+
+
+[適用方法の六つの問い](docs/archive/issues/2026/20261212_elasticaの適用方法.md#六つの問いのまとめ)と[概念と規約の棚卸し](docs/archive/issues/2026/20261212_elasticaの適用方法.md#概念と規約の棚卸し)から、今の規約に至った理由を辿れます。
+
+[elastica が知識の育て方を扱うようになった経緯](docs/concept-history.md)に、差分からの引き継ぎ、知識の整理、規約を組み合わせる solum の原案（旧称 habitat）の背景を残しています。
+
+- [業務タスクとデータの関係型の採用範囲](docs/archive/issues/2026/ISSUE-001.md)
+- [ID の発行](docs/archive/issues/2026/ISSUE-005.md)と[参照先の表示](docs/archive/issues/2026/ISSUE-002.md)
+- [提案ごとの採否と理由の記録](docs/archive/issues/2026/ISSUE-003.md)
+- [メタモデルの宣言と検査処理の境界](docs/archive/issues/2026/20261212_メタモデルの自己記述とブートストラップ.md)
+
+**知識を増やすのではなく、知識体系を育てる。**

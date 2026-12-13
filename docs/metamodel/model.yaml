@@ -69,7 +69,7 @@ records:
     fields:
       - {name: id, type: text}
       - {name: section, type: text}
-      - {name: specs, type: text, many: true}
+      - {name: specs, type: text, many: true, optional: true}
   - name: rule_source
     fields:
       - {name: repository, type: text}
