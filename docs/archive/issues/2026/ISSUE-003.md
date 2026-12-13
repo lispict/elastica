@@ -8,12 +8,14 @@ decisions:
   - key: issue-decisions
     targets: [E-033, E-046, E-047, E-049, E-050]
     revision: 0e7b5af048b4bdafd20a59e80af9f639fe894fe1
+    base: 4493f94465abefe7bd0290f7385e5dde259e3b42
     scope: 提案ごとの対象版、範囲、採否、理由を起点の Issue に記録し、Issue ID と判断キーで参照する
     outcome: accepted
     reason: 複数の仕様に共通する判断を一度だけ記録し、仕様ごとに背景と結論を辿れる。
   - key: independent-records
     targets: [E-033, E-046]
     revision: 0e7b5af048b4bdafd20a59e80af9f639fe894fe1
+    base: 4493f94465abefe7bd0290f7385e5dde259e3b42
     scope: 設計判断を独立した Markdown ファイルで管理する
     outcome: deferred
     reason: 起点の Issue と別に方針を改訂する必要が生じた段階で、独立 ID と参照の管理を再検討する。
