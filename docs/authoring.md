@@ -30,7 +30,7 @@ paths:
 
 Git から取り込んだ規約は `PROJECT.md` の YAML 直下の `inheritance` に、同じリポジトリ・採用版ごとにまとめます。elastica 自身はここで規約を作っているので `[]` です。省略した場合も継承の記録はありません。
 
-[更新試行の A](issues/20261212_elasticaの適用方法.md#二つのプロジェクトでの更新試行) に当てはめた例です。元の試行には規約 ID がなかったため、この例のために A の development と issue にそれぞれ ID を付けました。`source` は試行で使ったローカルリポジトリの名前です。
+[更新試行の A](archive/issues/2026/20261212_elasticaの適用方法.md#二つのプロジェクトでの更新試行) に当てはめた例です。元の試行には規約 ID がなかったため、この例のために A の development と issue にそれぞれ ID を付けました。`source` は試行で使ったローカルリポジトリの名前です。
 
 ```yaml
 inheritance:

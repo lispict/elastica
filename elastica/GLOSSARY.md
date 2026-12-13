@@ -43,7 +43,7 @@ habitat は役割を採用し、名称は検討中です。nemus の境界、fol
 
 どの radix を、どんな場面で組み合わせるかを定める用途別の体系。例えば [development](habitat/development.md) では、提案の経緯を追うときに `issue`、確認した版を照合するときに `review` を使います。[組み合わせの例](radix/README.md#組み合わせの例)も参照してください。
 
-germen だけで始めることもできます。habitat ごとに規約の内容まで変更できるかは[検討中](../docs/issues/20261212_elasticaの適用方法.md#規約の継承と調整)です。
+germen だけで始めることもできます。habitat ごとに規約の内容まで変更できるかは[検討中](../docs/archive/issues/2026/20261212_elasticaの適用方法.md#規約の継承と調整)です。
 
 ## serta
 
