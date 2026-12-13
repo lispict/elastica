@@ -44,6 +44,14 @@ records:
       - {name: priority, type: text, optional: true}
       - {name: targets, type: text, many: true}
       - {name: decisions, type: issue_decision, many: true, optional: true}
+      - {name: retirements, type: retirement, many: true, optional: true}
+  - name: retirement
+    fields:
+      - {name: id, type: text}
+      - {name: retired_at, type: text}
+      - {name: reason, type: text}
+      - {name: revision, type: text}
+      - {name: replaced_by, type: text, many: true}
   - name: issue_decision
     fields:
       - {name: key, type: text}
