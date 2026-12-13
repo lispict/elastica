@@ -7,8 +7,8 @@
 | habitat | 固有の問い | 現在地 |
 | --- | --- | --- |
 | [development](../habitat/development.md) | 何を実装してよいか。変更時に何を再確認するか | 自己仕様で実践中 |
-| [notes](../habitat/notes.md) | 書きかけの疑問のどの部分を既存の知識へ統合できるか | 診断表示のメモで試行 |
-| [memory](../habitat/memory.md) | 過去の観測から今回も利用できる知識はどれか | 適用仮説 |
+| [notes](../habitat/notes.md) | 書きかけの疑問のどの部分を既存の知識へ統合できるか | [一枚に残した例と一部を規約へ戻した例](../habitat/notes.md#既存のメモで試したこと) |
+| [memory](../habitat/memory.md) | 過去の観測から今回も利用できる知識はどれか | [別の版で過去の観測を照合](../habitat/memory.md#過去の観測を今回も使えるか)。別セッションでは未確認 |
 
 [概念辞書の nemus](../GLOSSARY.md#nemus) では、知識の育て方と、育てる対象を別々に捉える例を示します。
 
@@ -20,7 +20,7 @@
 
 ## 規約を ID で辿る
 
-このプロジェクトでは、habitat ごとに ID を付け、適用する radix の ID を冒頭の `uses` に列挙する。例えば [development](../habitat/development.md) の `uses` から このディレクトリの各文書の `references` で同じ `id` を持つ行を探すと、読む節と関連仕様の ID が分かる。適用する場面は本文の表で判断する。notes と memory は今のところ germen だけで試すので `uses: []` とした。
+このプロジェクトでは、habitat ごとに ID を付け、適用する radix の ID を冒頭の `uses` に列挙する。例えば [development](../habitat/development.md) の `uses` からこのディレクトリの各文書の `references` で同じ `id` を持つ行を探すと、読む節と関連仕様の ID が分かる。適用する場面は本文の表で判断する。notes と memory は今のところ germen だけで試すので `uses: []` とした。
 
 同じ規約を複数の habitat から選べる。節名やファイル名を変えても同じ規約なら ID を保ち、見出しや相対リンクを直す。別の目的で独立させる場合は新たに採番する。[継承元と手元の変更](../../docs/authoring.md#規約の継承元と手元の変更)は、共有元から取り込んだ場合にだけ記録する。
 
