@@ -1,6 +1,8 @@
 ---
 id: 20261212-194006-P01Q7QGX2W
 uses:
+  - 20261213-020037-88R3TC6JV8  # identity
+  - 20261213-020037-BPTC9GS17F  # reference
   - 20261212-194006-2KECWC0YZ0  # specification
   - 20261212-194006-XB652GKPPW  # issue
   - 20261212-194006-Y531AFYNR1  # review
@@ -16,6 +18,8 @@ uses:
 
 | 作業 | 参照する radix |
 | --- | --- |
+| ID を引き継ぐか新しく付けるか判断する | [identity](../radix/identity.md#identity)（試行） |
+| 既存の ID から参照先を確かめる | [reference](../radix/identity.md#reference)（試行） |
 | 仕様を記述する | [specification](../radix/development.md#specification) |
 | 課題と提案の経緯を追う | [issue](../radix/development.md#issue) |
 | 採用した範囲と版を確かめる | [review](../radix/development.md#review) |

@@ -2,7 +2,7 @@
 
 [一枚の文書](../germen/README.md)を更新するだけなら、追加の規約は要らない。例えば「この変更を実装してよいか」を繰り返し判断するときは、[habitat](../GLOSSARY.md#habitat) から作業に合う [radix](../GLOSSARY.md#radix) を選ぶ。個々の規約には `issue`、`review` など実務に合わせた英語の名前を使う。
 
-用途別の入口は `elastica/habitat/` に置き、[開発で選ぶ規約](development.md)はこのディレクトリで管理する。ファイル名や見出しの数で規約の単位を決めない。
+用途別の入口は `elastica/habitat/` に置き、[識別と参照](identity.md)や[開発固有の規約](development.md)はこのディレクトリで管理する。ファイル名や見出しの数で規約の単位を決めない。
 
 | habitat | 固有の問い | 現在地 |
 | --- | --- | --- |
@@ -16,9 +16,11 @@
 
 [development の issue](development.md#issue) では、課題の経緯と判断を辿るため、提案から対象仕様の ID へリンクする。[review](development.md#review) は確認した版と採用範囲を照合する。課題の経緯を調べるだけなら、レビューを実施する必要はない。
 
+[identity](identity.md#identity) と [reference](identity.md#reference) は一つのファイルに置き、別々に選べるようにした。まだ誰からも参照されていない観察記録に ID を付けるときは前者だけでよい。書きかけのメモから既存の観察記録を確かめるときは後者だけでよく、メモ自身に ID を発行する必要はない。
+
 ## 規約を ID で辿る
 
-このプロジェクトでは、habitat ごとに ID を付け、適用する radix の ID を冒頭の `uses` に列挙する。例えば [development](../habitat/development.md) の `uses` から [開発用の規約](development.md) の `references` で同じ `id` を持つ行を探すと、読む節と関連仕様の ID が分かる。適用する場面は本文の表で判断する。notes と memory は今のところ germen だけで試すので `uses: []` とした。
+このプロジェクトでは、habitat ごとに ID を付け、適用する radix の ID を冒頭の `uses` に列挙する。例えば [development](../habitat/development.md) の `uses` から このディレクトリの各文書の `references` で同じ `id` を持つ行を探すと、読む節と関連仕様の ID が分かる。適用する場面は本文の表で判断する。notes と memory は今のところ germen だけで試すので `uses: []` とした。
 
 同じ規約を複数の habitat から選べる。節名やファイル名を変えても同じ規約なら ID を保ち、見出しや相対リンクを直す。別の目的で独立させる場合は新たに採番する。[継承元と手元の変更](../../docs/authoring.md#規約の継承元と手元の変更)は、共有元から取り込んだ場合にだけ記録する。
 
