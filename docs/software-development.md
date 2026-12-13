@@ -63,7 +63,7 @@ elastica では、業務上の目的やルールから、システム機能、�
 
 ## 仕様モデル
 
-[Identity（同一性と識別）](identity.md) をメタモデルの共通原則とし、プロジェクト内で一つの論理 ID 空間を使います。採番時刻は UTC・秒単位に統一します。新規 ID は `YYYYMMDD-HHmmss-XXXXXXXXXX` の26文字とし、末尾に Base32 の乱数10文字を使います。[採用理由と判断記録](issues/ISSUE-005.md)
+[Identity（同一性と識別）](identity.md) をメタモデルの共通原則とし、プロジェクト内で一つの論理 ID 空間を使います。採番時刻は UTC・秒単位に統一します。新規 ID は `YYYYMMDD-HHmmss-XXXXXXXXXX` の26文字とし、末尾に Base32 の乱数10文字を使います。[採用理由と判断記録](archive/issues/2026/ISSUE-005.md)
 
 [elastica 自身の仕様棚卸し](spec-inventory.md) に、5ドメインの仕様と、参照切れの診断を題材にした確認手順をまとめています。
 
