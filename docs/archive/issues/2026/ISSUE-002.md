@@ -8,12 +8,14 @@ decisions:
   - key: display-names
     targets: [E-048, E-007, E-010]
     revision: e78b681fbe069c394a5f0dbd79d03400e8ae9394
+    base: 433d12e56344c2cafc1c5bbf2d2581c50164d0f8
     scope: 案 A の関係差分に対象版から参照先の名前と定義位置を補う
     outcome: accepted
     reason: 改名や移動の後も各版の定義から表示を再現できる。
   - key: aliases
     targets: [E-048, E-007]
     revision: e78b681fbe069c394a5f0dbd79d03400e8ae9394
+    base: 433d12e56344c2cafc1c5bbf2d2581c50164d0f8
     scope: 案 B の別名で参照を解決する
     outcome: rejected
     reason: 別名の重複検査と改名・廃止時の移行管理が必要になる。
