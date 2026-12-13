@@ -6,6 +6,15 @@
 
 [development habitat](../elastica/habitat/development.md) に用途別の規約をまとめています。仕様を書くときは[記述規約](authoring.md)、検査できる範囲を調べるときは[メタモデル](metamodel.md)、作業を引き継ぐときは [PROJECT.md](../PROJECT.md#次に確かめること) を参照してください。
 
+## 既存の資料に入口を加える試行
+
+検証用CLI `［非公開の検証版031］` の README と `docs/notes/` を一時領域に取り出し、次の保守担当者が保管操作を案内できるかを試した。既存の文書はそのままにして、仮の `PROJECT.md` に次の二つの参照先と役割を書いた。
+
+- **今、何を実行できるか。** `README.md` の「完了した Issue を1件ずつ保管する」を読む。確認した計画を `--apply` で適用できる。利用者向けの手順が変わったらこの節を直す。
+- **中断後に復旧を指示してよいか。** `docs/notes/archive-recovery.md` の「移動機能の初回実装」を読む。冒頭の操作表にある `--recover` は設計案。README に従って再試行を止め、保全したファイルを確認する。
+
+両方のリンク先と記述を照合した。同じ文書に提案と実装記録があると、ファイル名だけでは判断を誤りやすい。今回の範囲では[引き継ぎの入口](authoring.md#引き継ぐ範囲を案内する)から該当する節を直接案内できた。別の担当者が初見で判断できるかは未確認。
+
 ## 名前の由来
 
 > **Build by growing.**
@@ -125,8 +134,8 @@ Hierarchical Edge Bundling は、所属階層を通る経路に沿って意味�
 
 ## 技術候補と今後の検討
 
-入力の読込、型付きの内部モデル、検証・探索、出力の境界を分けます。YAML フロントマターの構造検証には JSON Schema が候補です。ID の一意性、参照先の種別、変更に対して辿る関係は、モデルの規則として実装します。ローカル CLI と Git で始める案を第一候補とし、実装言語は診断の扱いやすさと保守コストを見て決めます。 [JSON Schema の検証仕様](https://json-schema.org/draft/2020-12/draft-bhutton-json-schema-validation-01) · [YAML 1.2.2 仕様](https://yaml.org/spec/1.2.2/)
+入力の読込、型付きの内部モデル、検証・探索、出力の境界を分けます。YAML フロントマターの構造検証には JSON Schema が候補です。ID の一意性、参照先の種別、変更に対して辿る関係は、モデルの規則として実装します。現在は Git と Go 版の 検証用CLI を使っています。 [JSON Schema の検証仕様](https://json-schema.org/draft/2020-12/draft-bhutton-json-schema-validation-01) · [YAML 1.2.2 仕様](https://yaml.org/spec/1.2.2/)
 
 既存技術からは、MDA のプラットフォーム非依存モデルと実装側のモデルの分離、BPMN の業務フロー、DMN の意思決定表、UML の構造や状態、SysML の要求と検証の対応を参照します。自己仕様とコードの追跡には StrictDoc が比較対象です。適用する概念と範囲は、実際に記述する題材が出た段階で決めます。 [OMG MDA](https://www.omg.org/mda/faq_mda.htm) · [BPMN](https://www.omg.org/spec/BPMN/2.0.2) · [DMN](https://www.omg.org/spec/DMN/1.5) · [UML](https://www.omg.org/spec/UML/2.5.1) · [SysML](https://www.omg.org/spec/SysML/2.0) · [StrictDoc 自身の要求仕様](https://strictdoc.readthedocs.io/en/latest/latest/docs/strictdoc_20_l1_system_requirements.sdoc.html)
 
-実装再開前に合意するのは、最初に採用する要素と関係型、未確定・未形式化を記録する粒度、最初の検証で固定する期待値です。その後は自己適用で必要性が見えた順に、文書と可視化、業務フローや状態遷移、シナリオの導出と網羅率、実装・テストとの連携、AI 向けの情報取得を検討します。
+新しい検証を追加するときに合意するのは、最初に採用する要素と関係型、未確定・未形式化を記録する粒度、最初の検証で固定する期待値です。その後は自己適用で必要性が見えた順に、文書と可視化、業務フローや状態遷移、シナリオの導出と網羅率、実装・テストとの連携、AI 向けの情報取得を検討します。
