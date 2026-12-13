@@ -20,26 +20,8 @@ uses:
 | --- | --- |
 | ID を引き継ぐか新しく付けるか判断する | [identity](../radix/identity.md#identity) |
 | 既存の ID から参照先を確かめる | [reference](../radix/reference.md#reference) |
-| 仕様を記述する | [specification](../radix/specification.md#specification) |
+| 仕様を記述する | [specification](development/radix/specification.md#specification) |
 | 課題と提案の経緯を追う | [issue](../radix/issue.md#issue) |
 | 採用した範囲と版を確かめる | [review](../radix/review.md#review) |
 | 影響を受ける仕様を探す | [impact](../radix/impact.md#impact) |
-| 作業を別の人や AI に渡す | [handoff](../radix/handoff.md#handoff) と下記の [serta](#serta) |
-
-## serta
-
-ワーカーへの引き継ぎでは、次の順に必要な情報を選ぶ。
-
-1. **目的と範囲**　Issue と判断キー、変更前の版、レビュー対象版、採用した範囲を確かめる。実装の許可と照合できない場合は、調査用であることを明示する。
-2. **差分と前提**　両版の仕様を ID で比較する。追加・変更・廃止に加え、変更の理解に必要な既存の定義や制約を添える。削除側の参照先は変更前の版で探す。
-3. **確認と除外**　受入条件、対象外の提案、判断に不足している情報を明示する。詳細を渡さない項目も、必要なら対象版の ID から辿れるようにする。
-
-### 差分から漏れるものを確かめる
-
-差分を起点に、次の三つを別々に確かめる。今回の問いに答えられたら、関係先をすべて読み込む必要はない。
-
-| 問い | 差分の外で確かめるもの | 引き継ぎに残すもの |
-| --- | --- | --- |
-| 変更の意味を読めるか | 対象版で変わらなかった定義と制約 | 理解に必要な前提、その ID と参照理由 |
-| どの振る舞いを採用したか | 判断記録の版、Issue ID、判断キー | 判断が指す版・対象・範囲と、同じ対象で保留した部分 |
-| その後に何が変わったか | 確認した版と作業開始時の版の差分 | 確認後の追加分と、基準を切り替えるために必要な判断 |
+| 作業を別の人や AI に渡す | [handoff](../radix/handoff.md#handoff) と[開発時の追加条件](development/customizations/handoff.md#serta) |

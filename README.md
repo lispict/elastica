@@ -40,7 +40,7 @@ elastica は、人間と AI が知識を共有し、使いながら更新して�
 | 既存の資料から始める | [正本を移さずに導入した例](docs/archive/issues/2026/20261212_nemusの最小構成と知識体系の境界.md#既存プロジェクトへの導入試行) |
 | メモの一部だけ答えが出た | [残った問いを消さずに整理した二つの例](docs/guide/notes.md#既存のメモで試したこと) |
 | 過去の調査をもう一度使う | [再利用できた観測と、変わっていた保存場所](docs/guide/memory.md#過去の観測を今回も使えるか) |
-| 仕様変更を別の人や AI に引き継ぐ | [差分だけでは分からない採用範囲](elastica/solum/development.md#差分から漏れるものを確かめる) |
+| 仕様変更を別の人や AI に引き継ぐ | [差分だけでは分からない採用範囲](elastica/solum/development/customizations/handoff.md#差分から漏れるものを確かめる) |
 | 用途に合う規約を選ぶ | [規約の選び方](elastica/radix/README.md)・[組み合わせの例](docs/guide/規約の組み合わせ.md) |
 | 次の人や AI に必要な部分を渡す | [同じ知識から目的に応じて抜き出す例](docs/guide/germen/README.md#serta) |
 | elastica 自身の開発を再開する | [このプロジェクトの正本と作業方針](PROJECT.md)・[次に確かめること](docs/guide/development.md#次に確かめること) |
