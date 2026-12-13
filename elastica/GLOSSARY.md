@@ -8,7 +8,7 @@ elastica の基本概念には小文字のラテン語を使います。文書�
 | --- | --- | --- | --- |
 | germen | Seed | 芽・萌芽 | 知識を育てる原理 |
 | radix | Root | 根 | 個別に選べる管理規約 |
-| solum | habitat、Profile | 土壌・基盤 | 用途ごとの規約の組み合わせと適用条件 |
+| solum | Profile | 土壌・基盤 | 用途ごとの規約の組み合わせと適用条件 |
 | nemus | Grove | 木立 | 一緒に育てている知識体系 |
 | folium | Leaf | 葉 | 独立して更新できる知識の単位 |
 | pons | Bridge | 橋 | 知識同士を結ぶ意味のある関係 |
