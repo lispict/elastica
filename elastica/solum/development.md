@@ -10,7 +10,7 @@ uses:
   - 20261212-194006-62MK13VJYF  # handoff
 ---
 
-# development habitat
+# development solum
 
 仕様、設計意図、制約を管理し、変更時に何を実装し何を確かめるかを特定する。[germen](../germen/README.md) を土台に、作業に応じて以下の規約を選ぶ。メモを経由せずに仕様を記述できる。
 

@@ -8,14 +8,14 @@ elastica の基本概念には小文字のラテン語を使います。見出�
 | --- | --- | --- | --- |
 | [germen](#germen) | Seed | 芽・萌芽 | 知識を育てる原理 |
 | [radix](#radix) | Root | 根 | 個別に選べる管理規約 |
-| [habitat](#habitat)（仮称） | Profile | 生育環境 | 用途ごとの規約の組み合わせと適用条件 |
+| [solum](#solum) | habitat、Profile | 土壌・基盤 | 用途ごとの規約の組み合わせと適用条件 |
 | [nemus](#nemus) | Grove | 木立 | 一緒に育てている知識体系 |
 | [folium](#folium) | Leaf | 葉 | 独立して更新できる知識の単位 |
 | [pons](#pons) | Bridge | 橋 | 知識同士を結ぶ意味のある関係 |
 | [serta](#serta) | Sap | 葉や花を編んだ飾り | 目的に応じて知識を編み合わせたコンテキスト |
 | [cultus](#cultus) | Growth | 育成・手入れ | 知識体系を育てる営み |
 
-habitat は役割を採用し、名称は検討中です。nemus の境界、folium の粒度、pons の適用範囲、cultus の操作は実践を通じて見直します。表記は [elastica の名前の由来](germen/examples/名前の由来.md) に合わせています。
+nemus の境界、folium の粒度、pons の適用範囲、cultus の操作は実践を通じて見直します。表記は [elastica の名前の由来](germen/examples/名前の由来.md) に合わせています。
 
 ## 二枚の文書で読む
 
@@ -27,7 +27,7 @@ habitat は役割を採用し、名称は検討中です。nemus の境界、fol
 
 例えば、紹介文の「根を結べば必ず一体になる」という一節を見直す人には、命名の意図と、癒合の兆候が見られなかった観察例を、それぞれの出典と版を添えて渡します。この目的に合わせて編んだ文脈が **serta** です。
 
-この例は **germen** だけで成り立ちます。疑問をメモから既存の知識に統合する例は [notes](habitat/notes.md) で試しています。個別の規約（**radix**）を作業に応じて選ぶ仕組み（**habitat**）は、[開発での組み合わせ](habitat/development.md#適用する規約)で確認できます。
+この例は **germen** だけで成り立ちます。疑問をメモから既存の知識に統合する例は [notes](solum/notes.md) で試しています。個別の規約（**radix**）を作業に応じて選ぶ仕組み（**solum**）は、[開発での組み合わせ](solum/development.md#適用する規約)で確認できます。
 
 ## germen
 
@@ -37,13 +37,13 @@ habitat は役割を採用し、名称は検討中です。nemus の境界、fol
 
 ## radix
 
-知識の扱い方を目的ごとに切り出し、個別に選べるようにした管理規約。例えば課題の経緯を追う `issue` と、確認した版と範囲を特定する `review` です。一つの habitat だけで使う規約も radix と呼べます。以前の議論にある module と同じ役割です。
+知識の扱い方を目的ごとに切り出し、個別に選べるようにした管理規約。例えば課題の経緯を追う `issue` と、確認した版と範囲を特定する `review` です。一つの solum だけで使う規約も radix と呼べます。以前の議論にある module と同じ役割です。
 
-## habitat
+## solum
 
-どの radix を、どんな場面で組み合わせるかを定める用途別の体系。例えば [development](habitat/development.md) では、提案の経緯を追うときに `issue`、確認した版を照合するときに `review` を使います。[組み合わせの例](radix/README.md#組み合わせの例)も参照してください。
+どの radix を、どんな場面で組み合わせるかを定める用途別の規約のまとまり。根が張る土壌にたとえて solum と呼びます。旧称は habitat です。例えば [development](solum/development.md) では、提案の経緯を追うときに `issue`、確認した版を照合するときに `review` を使います。[組み合わせの例](radix/README.md#組み合わせの例)も参照してください。
 
-germen だけで始めることもできます。habitat ごとに規約の内容まで変更できるかは[検討中](../docs/archive/issues/2026/20261212_elasticaの適用方法.md#規約の継承と調整)です。
+germen だけで始めることもできます。solum ごとに規約の内容まで変更できるかは[検討中](../docs/archive/issues/2026/20261212_elasticaの適用方法.md#規約の継承と調整)です。
 
 ## serta
 
@@ -51,7 +51,7 @@ germen だけで始めることもできます。habitat ごとに規約の内�
 
 例えば「名前の由来を紹介したい」ときには命名の意図を、「根は必ず癒合するか」と聞かれたときには観察例と例外を渡します。同じ二枚から、目的の違う serta が得られます。
 
-[germen](germen/README.md#serta) は目的に合わせて取り出す原理を扱います。用途に応じて [habitat](#habitat) で必要な抽出規約を選びます。手で選んだ抜粋も、[開発用の引き継ぎ資料](habitat/development.md#serta)も、同じ条件を満たせば serta です。
+[germen](germen/README.md#serta) は目的に合わせて取り出す原理を扱います。用途に応じて [solum](#solum) で必要な抽出規約を選びます。手で選んだ抜粋も、[開発用の引き継ぎ資料](solum/development.md#serta)も、同じ条件を満たせば serta です。
 
 旧称は sucus（樹液）。必要な folium を選んで組み合わせる行為を、[葉や花を編む姿](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA%2A/Serta.html)に重ねて、serta と名付けました。
 
@@ -59,7 +59,7 @@ germen だけで始めることもできます。habitat ごとに規約の内�
 
 何を一緒に維持し、誰に引き継ぐかで範囲を決めた知識体系。例えば「読書会の運営について、次の担当者が判断できるようにする」という目的で、会場案内や過去の判断をまとめた範囲です。
 
-**habitat は規約の組み合わせ、nemus は育てている知識体系**です。二つの読書会で同じ notes habitat を使っても、会場案内や判断の経緯はそれぞれに属します。[読書会の試行](../docs/archive/issues/2026/20261212_nemusの最小構成と知識体系の境界.md#読書会の更新試行)では、一つのリポジトリに二つの会を置き、誰がどの案内を直すかを明示しました。フォルダの区切りだけでは更新範囲は決まりません。elastica 自身では [E-003](../docs/specs/仕様の基本/IDと正本の管理.md#プロジェクト内の識別と同一性) に従い、ID の重複をプロジェクト全体で確認します。別プロジェクト間の参照形式は未決定です。
+**solum は規約の組み合わせ、nemus は育てている知識体系**です。二つの読書会で同じ notes solum を使っても、会場案内や判断の経緯はそれぞれに属します。[読書会の試行](../docs/archive/issues/2026/20261212_nemusの最小構成と知識体系の境界.md#読書会の更新試行)では、一つのリポジトリに二つの会を置き、誰がどの案内を直すかを明示しました。フォルダの区切りだけでは更新範囲は決まりません。elastica 自身では [E-003](../docs/specs/仕様の基本/IDと正本の管理.md#プロジェクト内の識別と同一性) に従い、ID の重複をプロジェクト全体で確認します。別プロジェクト間の参照形式は未決定です。
 
 ## folium
 

@@ -61,7 +61,7 @@ records:
       - {name: scope, type: text}
       - {name: outcome, type: text}
       - {name: reason, type: text}
-  - name: habitat
+  - name: solum
     fields:
       - {name: id, type: text}
       - {name: uses, type: text, many: true}

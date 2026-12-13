@@ -37,7 +37,7 @@
 
 | 元の記録 | 今使う知識への反映 | 経緯や留保の残し方 |
 | --- | --- | --- |
-| [対話から残したメモ](../../docs/notes/inbox/context-extraction.md) | [開発の引き継ぎ](../habitat/development.md#serta)で、差分に加えて後から記録された採否も確認する | 自動化の範囲は未決。元のメモに次に調べる問いが残る |
+| [対話から残したメモ](../../docs/notes/inbox/context-extraction.md) | [開発の引き継ぎ](../solum/development.md#serta)で、差分に加えて後から記録された採否も確認する | 自動化の範囲は未決。元のメモに次に調べる問いが残る |
 | [橋の調査](examples/生きた根の橋.md) | 命名の説明から観察の記録を分け、例外も一緒に示す | 文献と図番号を示す。観察後の経過は推測しない |
 | [入口を検討した Issue](../../docs/archive/issues/2026/20261212_nemusの最小構成と知識体系の境界.md#projectmd-と-nemusmd) | [記述規約](../../docs/authoring.md#引き継ぐ範囲を案内する)で、専用の案内を置く条件を判断できる | 比較と試行結果は Issue に残す。完了後に統合漏れが見つかった例 |
 

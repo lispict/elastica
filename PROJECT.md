@@ -39,7 +39,7 @@ elastica の原理、管理規約、自己仕様とその判断の経緯を一�
 
 | 更新したいもの | 正本と案内 |
 | --- | --- |
-| 知識の扱い方 | [開発用の habitat](elastica/habitat/development.md) で作業に合う [radix](elastica/radix/README.md) を選ぶ |
+| 知識の扱い方 | [開発用の solum](elastica/solum/development.md) で作業に合う [radix](elastica/radix/README.md) を選ぶ |
 | 仕様とモデル形式 | [自己仕様](docs/specs/) と [メタモデル](docs/metamodel/)。[仕様一覧](docs/spec-index.md)から対象を探す |
 | 疑問や提案、採否の理由 | [メモ](docs/notes/inbox/) と [作業一覧](docs/lifecycle.md#一覧と履歴を読み分ける試行)、[保管した経緯](docs/archive/issues/)。[記述規約](docs/authoring.md)に沿って更新する |
 
@@ -51,9 +51,9 @@ elastica の原理、管理規約、自己仕様とその判断の経緯を一�
 
 | 今回の問い | どこを見直すか |
 | --- | --- |
-| メモの一部だけ答えが出た | [notes](elastica/habitat/notes.md#既存のメモで試したこと) で、元の一枚を育てるか、使う場所に答えを移して問いを残すか判断する |
-| 前に調べたことを今回も使えるか | [memory](elastica/habitat/memory.md#過去の観測を今回も使えるか) で、今回の条件でも使える結論と未確認の部分を分ける |
-| 変更のどこまでを次の人に渡すか | [development](elastica/habitat/development.md#差分から漏れるものを確かめる) で、差分の前提と採否、確認後の変更を照合する |
+| メモの一部だけ答えが出た | [notes](elastica/solum/notes.md#既存のメモで試したこと) で、元の一枚を育てるか、使う場所に答えを移して問いを残すか判断する |
+| 前に調べたことを今回も使えるか | [memory](elastica/solum/memory.md#過去の観測を今回も使えるか) で、今回の条件でも使える結論と未確認の部分を分ける |
+| 変更のどこまでを次の人に渡すか | [development](elastica/solum/development.md#差分から漏れるものを確かめる) で、差分の前提と採否、確認後の変更を照合する |
 
 ## Git での開発規約
 
@@ -70,7 +70,7 @@ elastica の原理、管理規約、自己仕様とその判断の経緯を一�
 
 ## 次に確かめること
 
-1. 前の会話を知らない AI に[引き継ぎの例](elastica/habitat/development.md#抽出例関係差分の表示方法を確認する)を渡します。
+1. 前の会話を知らない AI に[引き継ぎの例](elastica/solum/development.md#抽出例関係差分の表示方法を確認する)を渡します。
 2. AI が **何を、どの版で、どこまで変更できるか** を説明し、開発者が[確認条件](docs/specs/開発の進め方/実装への引き継ぎ.md#別のセッションでも作業を開始できる)と照らします。
 3. 判断に必要な情報が足りなければ、AI が不足した根拠を[元のメモ](docs/notes/inbox/context-extraction.md#残る問い)に記録します。
 
@@ -84,7 +84,7 @@ elastica の原理、管理規約、自己仕様とその判断の経緯を一�
 
 [適用方法の六つの問い](docs/archive/issues/2026/20261212_elasticaの適用方法.md#六つの問いのまとめ)と[概念と規約の棚卸し](docs/archive/issues/2026/20261212_elasticaの適用方法.md#概念と規約の棚卸し)から、今の規約に至った理由を辿れます。
 
-[elastica が知識の育て方を扱うようになった経緯](docs/concept-history.md)に、差分からの引き継ぎ、知識の整理、規約を組み合わせる habitat 案の背景を残しています。
+[elastica が知識の育て方を扱うようになった経緯](docs/concept-history.md)に、差分からの引き継ぎ、知識の整理、規約を組み合わせる solum の原案（旧称 habitat）の背景を残しています。
 
 - [業務タスクとデータの関係型の採用範囲](docs/archive/issues/2026/ISSUE-001.md)
 - [ID の発行](docs/archive/issues/2026/ISSUE-005.md)と[参照先の表示](docs/archive/issues/2026/ISSUE-002.md)

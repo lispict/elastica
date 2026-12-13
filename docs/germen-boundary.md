@@ -12,7 +12,7 @@
 | --- | --- |
 | [germen](../elastica/germen.md) で何を守るか | 採用した範囲と保留した点を、要約した後も区別する。 |
 | [nemus](../elastica/GLOSSARY.md#nemus) の範囲はどこか | 仕様と判断の経緯を一緒に維持する。別管理の CLI の実装は版を指定して参照する。 |
-| [habitat](../elastica/habitat/development.md) はどれか | 開発の判断を引き継ぐので development を使う。 |
+| [solum](../elastica/solum/development.md) はどれか | 開発の判断を引き継ぐので development を使う。 |
 | [radix](../elastica/radix/README.md) の何を使うか | Issue の判断キーと対象版を照合し、実装してよい範囲を確かめる。 |
 | [serta](../elastica/GLOSSARY.md#serta) に何を渡すか | [E-040](specs/開発の進め方/実装への引き継ぎ.md#ワーカーへの引き継ぎ情報) に沿って対象、版、判断と根拠を選ぶ。過去の全 Issue を毎回渡す必要はない。 |
 
