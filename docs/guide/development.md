@@ -4,7 +4,7 @@
 
 ## 確認例
 
-[実践例](../software-development.md)では [自己仕様](../自己仕様一覧.md) と `docs/metamodel/` を現在の場所で管理する。ブランチの運用は [このプロジェクトの選択](../../PROJECT.md) に従う。CLI や Radial を使わずにレビューしてもよい。
+[実践例](../reference/software-development.md)では [自己仕様](../自己仕様一覧.md) と `docs/metamodel/` を現在の場所で管理する。ブランチの運用は [このプロジェクトの選択](../../PROJECT.md) に従う。CLI や Radial を使わずにレビューしてもよい。
 
 [ISSUE-002](../archive/issues/2026/ISSUE-002.md) を開き、E-048 の差分表示に採用した案と見送った案、対象版を特定できる。Issue が終了しただけで、仕様全体を承認済みと扱わない。
 

@@ -51,12 +51,12 @@ elastica は、人間と AI が知識を共有し、使いながら更新する�
 
 ## 自己適用の記録
 
-[仕様一覧](docs/自己仕様一覧.md) · [自己仕様の仕分け](docs/germen-boundary.md) · [作業と履歴](docs/仕様と課題の履歴管理.md) · [版と互換性](docs/仕様の版と互換性.md) · [検査範囲](docs/メタモデルの読み込み.md)
+[仕様一覧](docs/自己仕様一覧.md) · [自己仕様の仕分け](docs/reference/germen-boundary.md) · [作業と履歴](docs/仕様と課題の履歴管理.md) · [版と互換性](docs/仕様の版と互換性.md) · [検査範囲](docs/メタモデルの読み込み.md)
 
 
 [適用方法の六つの問い](docs/archive/issues/2026/20261212_elasticaの適用方法.md#六つの問いのまとめ)と[概念と規約の棚卸し](docs/archive/issues/2026/20261212_elasticaの適用方法.md#概念と規約の棚卸し)から、今の規約に至った理由を辿れます。
 
-[elastica が知識の育て方を扱うようになった経緯](docs/concept-history.md)に、差分からの引き継ぎ、知識の整理、solum（用途別の規約の組み合わせ）の原案の背景を残しています。
+[elastica が知識の育て方を扱うようになった経緯](docs/reference/concept-history.md)に、差分からの引き継ぎ、知識の整理、solum（用途別の規約の組み合わせ）の原案の背景を残しています。
 
 - [業務タスクとデータの関係型の採用範囲](docs/archive/issues/2026/ISSUE-001.md)
 - [ID の発行](docs/archive/issues/2026/ISSUE-005.md)と[参照先の表示](docs/archive/issues/2026/ISSUE-002.md)

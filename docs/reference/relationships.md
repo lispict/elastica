@@ -22,7 +22,7 @@
 
 ## ワーカーから仕様レビューを辿る
 
-[ISSUE-001](archive/issues/2026/ISSUE-001.md) で、業務タスクからデータへの `reads` と `produces`、データ間の `references` を採用した。ワーカーが使う情報と、その情報の根拠を分けて記述する。
+[ISSUE-001](../archive/issues/2026/ISSUE-001.md) で、業務タスクからデータへの `reads` と `produces`、データ間の `references` を採用した。ワーカーが使う情報と、その情報の根拠を分けて記述する。
 
 | 辿る経路 | 分かること |
 | --- | --- |
