@@ -2,7 +2,7 @@
 
 **Build by growing.**
 
-インドゴムノキの気根を人が導き、年月をかけて川に橋を架ける。elastica という名前は、この [Living Root Bridge](docs/guide/germen/examples/名前の由来.md) に由来します。
+インドゴムノキの気根を人が導き、年月をかけて川に橋を架けます。elastica という名前は、この [Living Root Bridge](docs/guide/germen/examples/名前の由来.md) に由来します。
 
 elastica は、人間と AI が知識を共有し、使いながら更新するための知識管理手法です。出発点は [germen（知識を育てる原理）](elastica/germen.md) です。
 
