@@ -1,5 +1,7 @@
 # germen の「人間と AI」を、作成者と確認者の役割に置き換える検討
 
+> 保管時の案内：以下は改修前の検討。採用した範囲は [germen に残す原理の完了記録](../../issues/2026/20261213_germenに残す原理.md#完了記録2026-12-14)に残した。確認と採否の分担は germen 本体ではなく、用途別の規約で扱う。
+
 **検討の記録。仕様案としては確定していない。この検討では [germen（知識を育てる原理）の改修前の本文](https://gitlab.com/lispict/elastica-public/-/blob/d0e1d860eccf0805b97df6c299995dc26cb89e6d/elastica/germen.md)、概念辞書、既存の規約は変更していない。**
 
 ## 検討のきっかけ
@@ -47,4 +49,4 @@ elastica の現行規約では、仕様案の採用は開発者が判断する�
 
 ## 影響範囲
 
-調べた範囲では、「AIとの関係」と所有者に関する記述は `elastica/germen.md` にしかない。[germen だけで知識を育てる](../../guide/germen/README.md)や [germen の境界](../../germen-boundary.md)などに、人間と AI を前提にした記述がないかは、採用するときに確認する。
+調べた範囲では、「AIとの関係」と所有者に関する記述は `elastica/germen.md` にしかない。[germen だけで知識を育てる](../../../guide/germen/README.md)や [germen の境界](../../../germen-boundary.md)などに、人間と AI を前提にした記述がないかは、採用するときに確認する。
