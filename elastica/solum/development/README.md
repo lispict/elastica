@@ -25,3 +25,7 @@ uses:
 | 採用した範囲と版を確かめる | [review](../../radix/review.md#review) |
 | 影響を受ける仕様を探す | [impact](../../radix/impact.md#impact) |
 | 作業を別の人や AI に渡す | [handoff](../../radix/handoff.md#handoff) と[開発時の追加条件](customizations/handoff.md#serta) |
+
+## 作成、確認、採否を分ける
+
+作成者は、提案や引き継ぎ資料に元の記録と留保を残す。確認者は元の記録と照らし、反映漏れや意味の変化を報告する。独立した照合が必要な作業では二役を分ける。確認や検査の成功から採否の権限を推定しない。誰が採否を決めるかは導入先で定める。このリポジトリでは [PROJECT.md の担当表](../../../PROJECT.md#このプロジェクトの運用)に従う。

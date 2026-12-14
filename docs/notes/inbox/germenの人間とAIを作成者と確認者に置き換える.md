@@ -1,6 +1,6 @@
 # germen の「人間と AI」を、作成者と確認者の役割に置き換える検討
 
-**検討の記録。仕様案としては確定していない。[germen（知識を育てる原理）](../../../elastica/germen.md)、概念辞書、既存の規約は変更していない。**
+**検討の記録。仕様案としては確定していない。この検討では [germen（知識を育てる原理）の改修前の本文](https://gitlab.com/lispict/elastica-public/-/blob/d0e1d860eccf0805b97df6c299995dc26cb89e6d/elastica/germen.md)、概念辞書、既存の規約は変更していない。**
 
 ## 検討のきっかけ
 
