@@ -30,6 +30,7 @@ development:
 
 - 規約は `paths.elastica` の下にある。原理は `germen.md`、用途別の選択は `solum/`、個別の規約は `radix/` を読む。
 - 文書は `paths.docs` の下にある。仕様は `specs/`、形式は `metamodel/`、書き方は `authoring.md` を参照する。
+- このプロジェクトで新しく書く日本語の回答と文書本文、既存の回答や文書本文のうち日本語で修正する箇所には、[日本語の文章規約](docs/writing-ja.md)を適用する。文書やファイル名で避ける語も同じ規約に従う。
 - 疑問は `notes/inbox/` に残す。作業中の Issue は `issues/` から探し、終了分は必要に応じて1件ずつ `archive/issues/` に年別保管する。
 
 ## Git での開発規約
