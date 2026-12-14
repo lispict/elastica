@@ -23,7 +23,7 @@ uses:
 | 仕様を記述する | [specification](radix/specification.md#specification) |
 | 課題と提案の経緯を追う | [issue](../../radix/issue.md#issue) |
 | 採用した範囲と版を確かめる | [review](../../radix/review.md#review) |
-| 影響を受ける仕様を探す | [impact](../../radix/impact.md#impact) |
+| 影響を受ける仕様を探す | [impact](../../radix/impact.md#impact) と[開発時の確認範囲](customizations/impact.md) |
 | 作業を別の人や AI に渡す | [handoff](../../radix/handoff.md#handoff) と[開発時の追加条件](customizations/handoff.md#serta) |
 
 ## 作成、確認、採否を分ける
