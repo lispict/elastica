@@ -49,4 +49,4 @@ elastica の現行規約では、仕様案の採用は開発者が判断する�
 
 ## 影響範囲
 
-調べた範囲では、「AIとの関係」と所有者に関する記述は `elastica/germen.md` にしかない。[germen だけで知識を育てる](../../../guide/germen/README.md)や [germen の境界](../../../reference/germen-boundary.md)などに、人間と AI を前提にした記述がないかは、採用するときに確認する。
+調べた範囲では、「AIとの関係」と所有者に関する記述は `elastica/germen.md` にしかない。[germen だけで知識を育てる](../../../guide/germen/README.md)や [germen の境界](../../../germen-boundary.md)などに、人間と AI を前提にした記述がないかは、採用するときに確認する。
