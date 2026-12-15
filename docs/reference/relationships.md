@@ -8,13 +8,13 @@
 
 | 関係型 | 始点 → 終点 | 記述する事実 | 自己仕様での例 |
 | --- | --- | --- | --- |
-| `realizes` | 機能 → 業務タスク | 機能がタスクの全部または一部を実現する | E-019 の影響探索が E-011 の再確認対象の調査を支える |
-| `reads` | 業務タスク・機能 → データ | 処理の入力として読む | E-014 の検証が E-005 の意味的関係を読む |
-| `applies` | 機能 → ルール | 処理の判定に使う | E-014 が E-013 の参照整合性ルールを適用する |
-| `produces` | 業務タスク・機能 → データ | 処理の出力として生成する | E-014 が E-015 の診断を生成する |
-| `references` | データ → データ | 記録中の識別子や参照から相手の記録を特定できる | E-040 の引き継ぎ情報から E-033 のレビュー記録を特定する |
-| `specifies` | 確認条件 → 業務タスク・機能・データ・ルールのいずれか | 対象について観察できる期待を具体化する | E-016 が E-015 の診断から修正箇所を特定できることを求める |
-| `verifies` | テスト → 確認条件 | テストが確認する期待を示す | テスト例 A が E-016 を確かめる |
+| `realizes` | 機能 → 業務タスク | 機能がタスクの全部または一部を実現する | [E-019](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-019.md) の影響探索が [E-011](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-011.md) の再確認対象の調査を支える |
+| `reads` | 業務タスク・機能 → データ | 処理の入力として読む | [E-014](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-014.md) の検証が [E-005](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/specification/E-005.md) の意味的関係を読む |
+| `applies` | 機能 → ルール | 処理の判定に使う | [E-014](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-014.md) が [E-013](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-013.md) の参照整合性ルールを適用する |
+| `produces` | 業務タスク・機能 → データ | 処理の出力として生成する | [E-014](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-014.md) が [E-015](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-015.md) の診断を生成する |
+| `references` | データ → データ | 記録中の識別子や参照から相手の記録を特定できる | [E-040](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/agent/E-040.md) の引き継ぎ情報から [E-033](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/development/E-033.md) のレビュー記録を特定する |
+| `specifies` | 確認条件 → 業務タスク・機能・データ・ルールのいずれか | 対象について観察できる期待を具体化する | [E-016](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-016.md) が [E-015](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-015.md) の診断から修正箇所を特定できることを求める |
+| `verifies` | テスト → 確認条件 | テストが確認する期待を示す | テスト例 A が [E-016](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-016.md) を確かめる |
 
 最初の6型は仕様内の関係を表す。最後の `verifies` はテストの定義と仕様をつなぐ。既存のテストには管理先で付けた識別子を使い、仕様への対応を一度だけ記録する。テスト例 A は設計上の例として示す。実行した版や合否は実行記録に残す。
 
@@ -26,10 +26,10 @@
 
 | 辿る経路 | 分かること |
 | --- | --- |
-| E-041 → reads → E-040 | 実装タスクで引き継ぎ情報を読む |
-| E-040 → references → E-033 | 引き継ぎ情報からレビュー記録を特定できる |
-| E-040 → references → E-046 | 引き継ぎ情報から起点の Issue を特定できる |
-| E-033 ← produces ← E-032 | レビュー記録を作るタスクを逆引きできる |
+| [E-041](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/agent/E-041.md) → reads → [E-040](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/agent/E-040.md) | 実装タスクで引き継ぎ情報を読む |
+| [E-040](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/agent/E-040.md) → references → [E-033](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/development/E-033.md) | 引き継ぎ情報からレビュー記録を特定できる |
+| [E-040](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/agent/E-040.md) → references → [E-046](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/development/E-046.md) | 引き継ぎ情報から起点の Issue を特定できる |
+| [E-033](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/development/E-033.md) ← produces ← [E-032](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/development/E-032.md) | レビュー記録を作るタスクを逆引きできる |
 
 ここで E-046 は Issue の定義を指す。個々の引き継ぎには実際の Issue ID を記録する。単に本文で触れた相手や、作業順から推測した相手には `references` を付けない。例えば E-041 から E-040 への `references` は始点が業務タスクなのでエラーになる。入力には `reads` を使う。
 
@@ -39,13 +39,13 @@
 
 | 始点 | 関係型 | 終点 | 根拠 |
 | --- | --- | --- | --- |
-| E-014 | reads | E-005 | 参照元・関係型・参照先を検査する |
-| E-014 | applies | E-013 | 参照が有効かを判定する |
-| E-014 | produces | E-015 | 参照切れの診断を出す |
-| E-016 | specifies | E-013 | 参照先が存在しない場合を扱う |
-| E-016 | specifies | E-014 | 参照切れを報告し、CLI が失敗を返すことを求める |
-| E-016 | specifies | E-015 | 診断から参照元の修正箇所を特定できることを求める |
-| テスト例 A | verifies | E-016 | 参照先を未定義 ID に置き換え、終了結果と診断位置を照合する |
+| [E-014](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-014.md) | reads | [E-005](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/specification/E-005.md) | 参照元・関係型・参照先を検査する |
+| [E-014](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-014.md) | applies | [E-013](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-013.md) | 参照が有効かを判定する |
+| [E-014](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-014.md) | produces | [E-015](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-015.md) | 参照切れの診断を出す |
+| [E-016](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-016.md) | specifies | [E-013](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-013.md) | 参照先が存在しない場合を扱う |
+| [E-016](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-016.md) | specifies | [E-014](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-014.md) | 参照切れを報告し、CLI が失敗を返すことを求める |
+| [E-016](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-016.md) | specifies | [E-015](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-015.md) | 診断から参照元の修正箇所を特定できることを求める |
+| テスト例 A | verifies | [E-016](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-016.md) | 参照先を未定義 ID に置き換え、終了結果と診断位置を照合する |
 
 それぞれ別の変更で確認が必要になるため、E-016 から3本の関係を明示する。E-014 の入力をすべて辿っても、どの入力について E-016 が期待を述べているかは判別できない。
 

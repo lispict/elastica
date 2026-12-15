@@ -19,8 +19,8 @@ elastica `e56db31e0de99ca5a54aa1184fbb5acf7a664fc6` の自己仕様64件を Ruby
 
 | 除いた定義 | 参照切れ | 参照元の要素数 | 未定義 ID 別 | 参照元の主所属別 |
 | --- | ---: | ---: | --- | --- |
-| E-005 | 11 | 11 | E-005 が11件 | 可視化4、仕様3、検証3、エージェント1 |
-| E-005 と E-002 | 23 | 14 | E-005 が11件、E-002 が12件 | 可視化9、仕様6、検証5、エージェント2、開発1 |
+| [E-005](https://github.com/lispict/elastica/blob/e56db31e0de99ca5a54aa1184fbb5acf7a664fc6/specs/specification/E-005.md) | 11 | 11 | [E-005](https://github.com/lispict/elastica/blob/e56db31e0de99ca5a54aa1184fbb5acf7a664fc6/specs/specification/E-005.md) が11件 | 可視化4、仕様3、検証3、エージェント1 |
+| [E-005](https://github.com/lispict/elastica/blob/e56db31e0de99ca5a54aa1184fbb5acf7a664fc6/specs/specification/E-005.md) と [E-002](https://github.com/lispict/elastica/blob/e56db31e0de99ca5a54aa1184fbb5acf7a664fc6/specs/specification/E-002.md) | 23 | 14 | [E-005](https://github.com/lispict/elastica/blob/e56db31e0de99ca5a54aa1184fbb5acf7a664fc6/specs/specification/E-005.md) が11件、[E-002](https://github.com/lispict/elastica/blob/e56db31e0de99ca5a54aa1184fbb5acf7a664fc6/specs/specification/E-002.md) が12件 | 可視化9、仕様6、検証5、エージェント2、開発1 |
 
 一つの参照元が両方を指すことがある。後者で「23件」とだけ表示すると、直すべき定義の数とも、影響を受けた要素の数とも読み違えられる。
 

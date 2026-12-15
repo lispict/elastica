@@ -6,8 +6,8 @@
 
 | 判定 | 問い | 参照整合性の例 |
 | --- | --- | --- |
-| モデルの検査 | 入力を一意に解釈し、定義された関係を辿れるか | 機能 E-014 が適用する E-013 は実在するルールか |
-| 仕様のテスト | 指定した入力に対する実測値が、合意した期待を満たすか | 存在しない ID を与えたとき、CLI が失敗し、正しい参照元を示すか（E-016） |
+| モデルの検査 | 入力を一意に解釈し、定義された関係を辿れるか | 機能 [E-014](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-014.md) が適用する [E-013](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-013.md) は実在するルールか |
+| 仕様のテスト | 指定した入力に対する実測値が、合意した期待を満たすか | 存在しない ID を与えたとき、CLI が失敗し、正しい参照元を示すか（[E-016](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-016.md)） |
 | 人によるレビュー | その期待は業務上の目的に合っているか | 表示された情報だけで開発者が修正できるか |
 
 壊れた入力を正しく拒否できた場合、**入力の検査は失敗し、検証器のテストは成功する。** 二つの結果にそれぞれ対象と版を記録する。
@@ -52,10 +52,10 @@ E-014 の `applies` の参照先を E-013 から未定義の E-999 に変更し�
 | 項目 | 期待する値 |
 | --- | --- |
 | コードと重大度 | `UNKNOWN_REFERENCE`、エラー |
-| 修正対象の要素 | E-014 |
+| 修正対象の要素 | [E-014](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-014.md) |
 | 定義元 | `validation.json#/elements/0/relationships/0/target` |
 | 関係型と指定値 | `applies`、E-999 |
-| 説明 | E-014 の適用先 E-999 が見つかりません。ルールの ID と定義を確認してください。 |
+| 説明 | [E-014](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-014.md) の適用先 E-999 が見つかりません。ルールの ID と定義を確認してください。 |
 
 CLI の文章とエージェント向けの構造化出力は、同じ診断記録から作られる。ID 自体が欠けている場合は対象 ID が空になるが、定義位置を手掛かりに修正できる。検証ごとに入力と検証器の版が記録される。同じ入力と規則を使えば、定義元、項目位置、コードの順に並んだ同じ診断が返される。
 
@@ -65,13 +65,13 @@ CLI の文章とエージェント向けの構造化出力は、同じ診断記�
 
 | 入力の変更 | 期待する診断 | 後続処理 |
 | --- | --- | --- |
-| E-013 を E-014 より後に定義する | なし | 続行 |
-| 適用先を E-999 にする | `UNKNOWN_REFERENCE` のみ。E-014 の適用先を示す | 中断 |
-| 適用先を E-015 にする | `WRONG_ENDPOINT_KIND`。期待はルール、実際はデータ | 中断 |
-| E-013 を同じ ID でもう一つ定義する | `DUPLICATE_ID`。両方の位置を示す | 中断 |
-| E-014 の主所属を外す | `INVALID_MEMBERSHIP` のみ | 中断 |
-| E-014 から E-013 への同じ適用関係を追加する | `DUPLICATE_RELATION`。探索結果の機能は1件 | 続行 |
-| E-999 を指定した後で E-013 に戻して再検証する | 今回の参照切れは0件。過去の診断と区別する | 続行 |
+| [E-013](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-013.md) を [E-014](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-014.md) より後に定義する | なし | 続行 |
+| 適用先を E-999 にする | `UNKNOWN_REFERENCE` のみ。[E-014](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-014.md) の適用先を示す | 中断 |
+| 適用先を [E-015](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-015.md) にする | `WRONG_ENDPOINT_KIND`。期待はルール、実際はデータ | 中断 |
+| [E-013](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-013.md) を同じ ID でもう一つ定義する | `DUPLICATE_ID`。両方の位置を示す | 中断 |
+| [E-014](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-014.md) の主所属を外す | `INVALID_MEMBERSHIP` のみ | 中断 |
+| [E-014](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-014.md) から [E-013](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-013.md) への同じ適用関係を追加する | `DUPLICATE_RELATION`。探索結果の機能は1件 | 続行 |
+| E-999 を指定した後で [E-013](https://github.com/lispict/elastica/blob/915ef9c13d9b5aebfe57c2cd72e047f593b452d9/specs/verification/E-013.md) に戻して再検証する | 今回の参照切れは0件。過去の診断と区別する | 続行 |
 
 参照切れの例は E-016、修正後の再検証は E-017 に対応する。種別違いは E-013 の別の判定なので、独立した確認条件の候補とする。採用時には期待値をレビューし、検証器の出力をそのまま正解にしないようにする。
 
