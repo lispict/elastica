@@ -28,7 +28,7 @@ elastica では[担当表](../../PROJECT.md#このプロジェクトの運用)�
 >
 > **対象外**　別名による参照解決は見送り。承認されたのは表示方法とレビュー手順。表示機能の実装を依頼されたとは判断できない。
 >
-> **出典**　elastica の変更前 `433d12e56344c2cafc1c5bbf2d2581c50164d0f8`、レビュー対象 `e78b681fbe069c394a5f0dbd79d03400e8ae9394`。判断は `9ef40dc0b3c0890226f2396694dd63b7acc0486a` の ISSUE-002 にある `display-names` と `aliases` を参照。
+> **出典**　elastica の変更前 `433d12e56344c2cafc1c5bbf2d2581c50164d0f8`、レビュー対象 `e78b681fbe069c394a5f0dbd79d03400e8ae9394`。判断は `9ef40dc0b3c0890226f2396694dd63b7acc0486a` の [ISSUE-002](https://github.com/lispict/elastica/blob/9ef40dc0b3c0890226f2396694dd63b7acc0486a/issues/ISSUE-002.md) にある `display-names` と `aliases` を参照。
 
 この例では、差分の取得に Git を使い、E-002 と後から記録された判断を別に参照した。判断記録の版をレビュー対象版と取り違えない。実装用に渡すときは [E-040](../specs/開発の進め方/実装への引き継ぎ.md#ワーカーへの引き継ぎ情報) の引き継ぎ情報と照合する。
 
