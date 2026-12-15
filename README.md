@@ -59,16 +59,6 @@ elastica を使って独自に作成した文書やソフトウェアに、こ�
 
 ## 自己適用の記録
 
-[仕様一覧](docs/自己仕様一覧.md) · [自己仕様の仕分け](docs/reference/germen-boundary.md) · [作業と履歴](docs/仕様と課題の履歴管理.md) · [版と互換性](docs/仕様の版と互換性.md) · [検査範囲](docs/メタモデルの読み込み.md)
-
-
-[適用方法の六つの問い](docs/archive/issues/2026/20261212_elasticaの適用方法.md#六つの問いのまとめ)と[概念と規約の棚卸し](docs/archive/issues/2026/20261212_elasticaの適用方法.md#概念と規約の棚卸し)から、今の規約に至った理由を辿れます。
-
-[elastica が知識の育て方を扱うようになった経緯](docs/reference/concept-history.md)に、差分からの引き継ぎ、知識の整理、solum（用途別の規約の組み合わせ）の原案の背景を残しています。
-
-- [業務タスクとデータの関係型の採用範囲](docs/archive/issues/2026/ISSUE-001.md)
-- [ID の発行](docs/archive/issues/2026/ISSUE-005.md)と[参照先の表示](docs/archive/issues/2026/ISSUE-002.md)
-- [提案ごとの採否と理由の記録](docs/archive/issues/2026/ISSUE-003.md)
-- [メタモデルの宣言と検査処理の境界](docs/archive/issues/2026/20261212_メタモデルの自己記述とブートストラップ.md)
+[自己適用の記録](docs/自己適用の記録.md)から、elastica 自身の仕様と判断の経緯を辿れます。
 
 **知識を増やすのではなく、知識体系を育てる。**
