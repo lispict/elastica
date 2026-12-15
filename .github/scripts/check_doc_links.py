@@ -120,5 +120,5 @@ def check(ref):
 
 if __name__ == '__main__':
     if len(sys.argv) != 3:
-        sys.exit('usage: python3 scripts/check_doc_links.py BASE CANDIDATE')
+        sys.exit('usage: python3 .github/scripts/check_doc_links.py BASE CANDIDATE')
     sys.exit(report(check(sys.argv[1]), check(sys.argv[2])))
