@@ -2,7 +2,7 @@
 
 手順を選んだ理由と、三つのプロジェクトで確かめた範囲を記録する。これからの作業は [開発用 solum の導入と既存文書の移行](../guide/開発用solumの導入と移行.md) を参照する。
 
-当時の経緯と判断の起点は Issue `20261214-144456-X26WHCZDSJ` の [elastica `af974c0fd42fb6fb3a89ba94b2d1f85989126c5a` 時点の記録](https://gitlab.com/lispict/elastica-public/-/blob/af974c0fd42fb6fb3a89ba94b2d1f85989126c5a/docs/issues/20261214_導入時に独立した二つの確認表を照合する.md) にある。Issue は終了して保管先が変わっても、同じ ID とコミットから辿る。ここには元の試験記録や判断を複製せず、試行の違いと制約だけを記す。
+当時の経緯と判断の起点は Issue `20261214-144456-X26WHCZDSJ` の [elastica `8c52f2a199cd844ce704ddd252150d98e582191e` 時点の記録](https://github.com/lispict/elastica/blob/8c52f2a199cd844ce704ddd252150d98e582191e/docs/issues/20261214_導入時に独立した二つの確認表を照合する.md) にある。Issue は終了して保管先が変わっても、同じ ID とコミットから辿る。ここには元の試験記録や判断を複製せず、試行の違いと制約だけを記す。
 
 | 試行と根拠 | 手順を選んだ理由 |
 | --- | --- |
