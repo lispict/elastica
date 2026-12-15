@@ -11,8 +11,8 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - name: Test the checker
-        run: python3 scripts/test_doc_links.py
+        run: python3 .github/scripts/test_doc_links.py
       - name: Reject new broken links
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
-        run: python3 scripts/check_doc_links.py "$BASE_SHA" HEAD
+        run: python3 .github/scripts/check_doc_links.py "$BASE_SHA" HEAD
